@@ -1,0 +1,413 @@
+{
+  "generatedAt": "2026-06-05",
+  "totalProducts": 51,
+  "sourceImages": 48,
+  "matchedProducts": 49,
+  "unmatchedProducts": [
+    {
+      "id": "ragi-flour",
+      "name": "Ragi Meal / Ragi Flour (Finger Millet)",
+      "categoryId": "specialty-flours"
+    },
+    {
+      "id": "multigrain-flour",
+      "name": "Multigrain Flour",
+      "categoryId": "specialty-flours"
+    }
+  ],
+  "unusedImages": [],
+  "matches": [
+    {
+      "productId": "barley",
+      "productName": "Barley",
+      "categoryId": "grains",
+      "imagePath": "jpg/Grains & Corn Products/Barley.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "black-eyed-peas",
+      "productName": "Black Eyed Peas",
+      "categoryId": "pulses",
+      "imagePath": "jpg/Pulses & Beans/Black Eyed Peas.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "black-pepper",
+      "productName": "Black Pepper (India / Vietnam)",
+      "categoryId": "spices",
+      "imagePath": "jpg/Spices/Black Pepper (India, Vietnam).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "broken-rice",
+      "productName": "Broken Rice",
+      "categoryId": "rice",
+      "imagePath": "jpg/Rice & Milled Products/Broken Rice.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "chickpeas",
+      "productName": "Chickpeas / Kabuli Chana",
+      "categoryId": "pulses",
+      "imagePath": "jpg/Pulses & Beans/Chickpeas, Kabuli Chana.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "coriander-seeds",
+      "productName": "Coriander Seeds (from India)",
+      "categoryId": "spices",
+      "imagePath": "jpg/Spices/Coriander Seeds (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "corn-flour",
+      "productName": "Corn Flour (from India)",
+      "categoryId": "grains",
+      "imagePath": "jpg/Grains & Corn Products/Corn Flour (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "corn-flour-food",
+      "productName": "Corn Flour — Food Grade (from India)",
+      "categoryId": "food-ingredients",
+      "imagePath": "jpg/Food Ingredients & Sweeteners/Corn Flour - Food Grade (from India).jpg",
+      "method": "exact",
+      "score": 215
+    },
+    {
+      "productId": "corn-meal",
+      "productName": "Corn Meal",
+      "categoryId": "grains",
+      "imagePath": "jpg/Grains & Corn Products/Corn Meal.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "cumin-seeds",
+      "productName": "Cumin Seeds / Jeera (from India)",
+      "categoryId": "spices",
+      "imagePath": "jpg/Spices/Cumin Seeds, Jeera (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "dap",
+      "productName": "DAP Fertilizer 18-46-0",
+      "categoryId": "fertilizer",
+      "imagePath": "jpg/Fertilizers/DAP Fertilizer 18-46-0.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "fennel-seeds",
+      "productName": "Fennel Seeds / Saunf (from India)",
+      "categoryId": "spices",
+      "imagePath": "jpg/Spices/Fennel Seeds, Saunf (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "fenugreek",
+      "productName": "Fenugreek Seeds (from India)",
+      "categoryId": "spices",
+      "imagePath": "jpg/Spices/Fenugreek Seeds (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "flaking-grits",
+      "productName": "Flaking Grits",
+      "categoryId": "grains",
+      "imagePath": "jpg/Grains & Corn Products/Flaking Grits.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "gram-flour",
+      "productName": "Gram Flour / Besan",
+      "categoryId": "pulses",
+      "imagePath": "jpg/Pulses & Beans/Gram Flour, Besan.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "gram-grits",
+      "productName": "Gram Grits / Chana Grits",
+      "categoryId": "pulses",
+      "imagePath": "jpg/Pulses & Beans/Gram Grits, Chana Grits.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "green-moong",
+      "productName": "Green Moong Beans / Mung Beans",
+      "categoryId": "pulses",
+      "imagePath": "jpg/Pulses & Beans/Green Moong Beans, Mung Beans.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "groundnut-kernels",
+      "productName": "Groundnut Kernels / Peanuts HPS (from India)",
+      "categoryId": "oilseeds",
+      "imagePath": "jpg/Oilseeds & Kernels/Groundnut Kernels, Peanuts HPS (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "groundnut-meal",
+      "productName": "Groundnut Meal / Peanut Cake / Peanut DOC",
+      "categoryId": "animal-feed",
+      "imagePath": "jpg/Animal Feed Ingredients/Groundnut Meal, Peanut Cake, Peanut DOC.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "groundnut-oil",
+      "productName": "Groundnut Oil (from India)",
+      "categoryId": "edible-oils",
+      "imagePath": "jpg/Edible Oils/Groundnut Oil (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "jowar-flour",
+      "productName": "Jowar Meal / Jowar Flour (Sorghum Flour)",
+      "categoryId": "specialty-flours",
+      "imagePath": "jpg/Grains & Corn Products/Sorghum.jpg",
+      "method": "exact",
+      "score": 94
+    },
+    {
+      "productId": "liquid-glucose",
+      "productName": "Liquid Glucose (from India)",
+      "categoryId": "food-ingredients",
+      "imagePath": "jpg/Food Ingredients & Sweeteners/Liquid Glucose (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "maize-grits",
+      "productName": "Maize Grits / Corn Grits",
+      "categoryId": "grains",
+      "imagePath": "jpg/Grains & Corn Products/Maize Grits, Corn Grits.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "mustard-seeds",
+      "productName": "Mustard Seeds (from India)",
+      "categoryId": "spices",
+      "imagePath": "jpg/Spices/Mustard Seeds (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "npk",
+      "productName": "NPK Complex Fertilizer",
+      "categoryId": "fertilizer",
+      "imagePath": "jpg/Fertilizers/NPK Complex Fertilizer.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "palm-oil",
+      "productName": "Palm Oil RBD",
+      "categoryId": "edible-oils",
+      "imagePath": "jpg/Edible Oils/Palm Oil RBD.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "pigeon-peas",
+      "productName": "Pigeon Peas / Toor Dal",
+      "categoryId": "pulses",
+      "imagePath": "jpg/Pulses & Beans/Pigeon Peas, Toor Dal.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "rapeseed",
+      "productName": "Rapeseed / Canola Seed",
+      "categoryId": "oilseeds",
+      "imagePath": "jpg/Oilseeds & Kernels/Rapeseed, Canola Seed.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "rapeseed-meal",
+      "productName": "Rapeseed Meal / Canola Meal / Mustard Meal",
+      "categoryId": "animal-feed",
+      "imagePath": "jpg/Animal Feed Ingredients/Rapeseed Meal, Canola Meal, Mustard Meal.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "red-chilli",
+      "productName": "Red Chilli (from India)",
+      "categoryId": "spices",
+      "imagePath": "jpg/Spices/Red Chili (from India).jpg",
+      "method": "fuzzy",
+      "score": 90
+    },
+    {
+      "productId": "red-lentils",
+      "productName": "Red Lentils / Masoor Dal",
+      "categoryId": "pulses",
+      "imagePath": "jpg/Pulses & Beans/Red Lentils, Masoor Dal.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "rice-bran-doc",
+      "productName": "Rice Bran DOC / Deoiled Rice Bran",
+      "categoryId": "animal-feed",
+      "imagePath": "jpg/Animal Feed Ingredients/Rice Bran DOC, Deoiled Rice Bran.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "rice-ddgs",
+      "productName": "Rice DDGS (Distillers Dried Grains with Solubles)",
+      "categoryId": "animal-feed",
+      "imagePath": "jpg/Animal Feed Ingredients/Rice DDGS (Distillers Dried Grains with Solubles.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "rice-flour",
+      "productName": "Rice Flour (from India)",
+      "categoryId": "rice",
+      "imagePath": "jpg/Rice & Milled Products/Rice Flour (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "rice-flour-food",
+      "productName": "Rice Flour — Food Grade (from India)",
+      "categoryId": "food-ingredients",
+      "imagePath": "jpg/Food Ingredients & Sweeteners/Rice Flour - Food Grade (from India).jpg",
+      "method": "exact",
+      "score": 215
+    },
+    {
+      "productId": "rice-grits",
+      "productName": "Rice Grits (from India)",
+      "categoryId": "rice",
+      "imagePath": "jpg/Rice & Milled Products/Rice Grits (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "sesame-seeds",
+      "productName": "Sesame Seeds (White / Black)",
+      "categoryId": "oilseeds",
+      "imagePath": "jpg/Oilseeds & Kernels/Sesame Seeds (White, Black).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "sorghum",
+      "productName": "Sorghum",
+      "categoryId": "grains",
+      "imagePath": "jpg/Grains & Corn Products/Sorghum.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "soybean-meal",
+      "productName": "Soybean Meal / Soyameal / SBM",
+      "categoryId": "animal-feed",
+      "imagePath": "jpg/Animal Feed Ingredients/Soybean Meal, Soyameal, SBM.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "soybean-oil",
+      "productName": "Soybean Oil",
+      "categoryId": "edible-oils",
+      "imagePath": "jpg/Edible Oils/Soybean Oil.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "soybeans",
+      "productName": "Soybeans",
+      "categoryId": "oilseeds",
+      "imagePath": "jpg/Oilseeds & Kernels/Soybeans.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "sunflower-meal",
+      "productName": "Sunflower Meal / Sunflower DOC",
+      "categoryId": "animal-feed",
+      "imagePath": "jpg/Animal Feed Ingredients/Sunflower Meal, Sunflower DOC.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "sunflower-seeds",
+      "productName": "Sunflower Seeds",
+      "categoryId": "oilseeds",
+      "imagePath": "jpg/Oilseeds & Kernels/Sunflower Seeds.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "turmeric",
+      "productName": "Turmeric (from India)",
+      "categoryId": "spices",
+      "imagePath": "jpg/Spices/Turmeric (from India).jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "urea",
+      "productName": "Urea 46%N",
+      "categoryId": "fertilizer",
+      "imagePath": "jpg/Fertilizers/Urea 46%N.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "wheat",
+      "productName": "Wheat",
+      "categoryId": "grains",
+      "imagePath": "jpg/Grains & Corn Products/Wheat.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "wheat-bran",
+      "productName": "Wheat Bran",
+      "categoryId": "animal-feed",
+      "imagePath": "jpg/Animal Feed Ingredients/Wheat Bran.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "yellow-maize",
+      "productName": "Yellow Maize / Corn",
+      "categoryId": "grains",
+      "imagePath": "jpg/Grains & Corn Products/Yellow Maize, Corn.jpg",
+      "method": "exact",
+      "score": 175
+    },
+    {
+      "productId": "yellow-maize-feed",
+      "productName": "Yellow Maize / Feed Corn",
+      "categoryId": "animal-feed",
+      "imagePath": "jpg/Animal Feed Ingredients/Yellow Maize, Feed Corn.jpg",
+      "method": "exact",
+      "score": 193
+    }
+  ]
+}

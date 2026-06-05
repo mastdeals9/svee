@@ -7,35 +7,12 @@ import { Button } from '@/components/ui/button';
 import { ChevronRight, ArrowLeft, CheckCircle2, MessageCircle, FileText, PackageCheck, Ship, Globe2 } from 'lucide-react';
 import { categories } from '@/data/categories';
 import { products } from '@/data/products';
-import { contentImages } from '@/data/media';
+import { getProductImage } from '@/data/product-images';
+import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 import { categoryPath, categorySlugToId, productDetailPath } from '@/pages/Products';
 import type { Language, Product } from '@shared/schema';
 
 const WHATSAPP_NUMBER = '6281510551111';
-
-const productImageMap: Record<string, string> = {
-  'soybean-meal': contentImages.product3,
-  'rapeseed-meal': contentImages.product3,
-  'rice-ddgs': contentImages.banner2,
-  'yellow-maize-feed': contentImages.product2,
-  'corn-grits-feed': contentImages.product2,
-  'groundnut-meal': contentImages.product3,
-  'wheat-bran': contentImages.banner2,
-  'sunflower-meal': contentImages.product3,
-  'soy-hulls': contentImages.product3,
-  'yellow-maize': contentImages.product2,
-  'corn-grits': contentImages.product2,
-  'maize-grits': contentImages.product2,
-  'corn-flour': contentImages.banner2,
-  'rice-grits': contentImages.banner2,
-  'rice-flour': contentImages.banner2,
-  'groundnut-kernels': contentImages.product3,
-  'sesame-seeds': contentImages.product3,
-  'red-chilli': contentImages.product1,
-  turmeric: contentImages.product1,
-  'cumin-seeds': contentImages.product1,
-  'liquid-glucose': contentImages.banner3,
-};
 
 function parseSpecRows(product: Product, language: Language) {
   return product.specifications?.[language]
@@ -89,6 +66,7 @@ export default function ProductDetail() {
   const product = products.find(p => p.id === productId && p.categoryId === categoryId);
   const related = products.filter(p => p.categoryId === categoryId && p.id !== productId).slice(0, 3);
   const specRows = product ? parseSpecRows(product, language) : [];
+  const productImage = product ? getProductImage(product) : undefined;
 
   useEffect(() => {
     if (!product) return;
@@ -128,7 +106,6 @@ export default function ProductDetail() {
 
   if (!categorySlug || !productId) return null;
 
-  const productImage = product ? (productImageMap[product.id] ?? contentImages.product2) : contentImages.product2;
   const waMsg = language === 'en'
     ? `Hello PT Svee International, I would like to enquire about ${product?.name.en ?? productId}. Please advise availability, origin, packing and indicative price.`
     : `Halo PT Svee International, saya ingin bertanya tentang ${product?.name.id ?? productId}. Mohon informasikan ketersediaan, asal, kemasan dan indikasi harga.`;
@@ -205,12 +182,20 @@ export default function ProductDetail() {
                   </div>
 
                   <div className="relative image-treatment overflow-hidden bg-white">
-                    <img
-                      src={productImage}
-                      alt={product.name[language]}
-                      className="w-full aspect-[4/3] object-cover"
-                      data-testid="img-product"
-                    />
+                    {productImage && (
+                      <ResponsiveImage
+                        src={productImage.src}
+                        srcSet={productImage.srcSet}
+                        sizes="(min-width: 1024px) 44vw, 100vw"
+                        alt={product.name[language]}
+                        width={productImage.width}
+                        height={productImage.height}
+                        className="w-full aspect-[4/3] object-cover"
+                        loading="eager"
+                        fetchPriority="high"
+                        data-testid="img-product"
+                      />
+                    )}
                   </div>
                 </div>
 

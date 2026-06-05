@@ -10,7 +10,7 @@ export const categories: ProductCategory[] = [
       id: 'Soybean meal, rapeseed meal, rice DDGS, jagung kuning, corn grits dan bahan baku pakan lainnya untuk pabrik pakan ternak di Indonesia. Asal: India dan pasar terpercaya lainnya.',
     },
     icon: 'feed',
-    productCount: 9,
+    productCount: 8,
   },
   {
     id: 'grains',

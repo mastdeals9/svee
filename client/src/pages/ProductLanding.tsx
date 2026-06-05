@@ -4,17 +4,23 @@ import { useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { CheckCircle2, MessageCircle, ChevronRight, ArrowRight } from 'lucide-react';
 import { productLandings } from '@/data/product-landings';
-import { contentImages } from '@/data/media';
+import { products } from '@/data/products';
+import { getProductImage } from '@/data/product-images';
+import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 
 const WHATSAPP_NUMBER = '6281510551111';
 
-const imageMap: Record<string, string> = {
-  grains: contentImages.product2,
-  oilseeds: contentImages.product3,
-  spices: contentImages.product1,
-  bannerGrains: contentImages.banner2,
-  bannerOilseeds: contentImages.banner3,
-  bannerSpices: contentImages.banner1,
+const landingProductIds: Record<string, string> = {
+  'soybean-meal-soyameal-indonesia': 'soybean-meal',
+  'rice-ddgs-indonesia': 'rice-ddgs',
+  'rapeseed-meal-canola-meal-indonesia': 'rapeseed-meal',
+  'yellow-maize-feed-corn-indonesia': 'yellow-maize-feed',
+  'corn-grits-maize-grits-india': 'maize-grits',
+  'rice-grits-indonesia': 'rice-grits',
+  'corn-flour-india': 'corn-flour',
+  'rice-flour-india': 'rice-flour',
+  'groundnut-kernels-peanuts-india': 'groundnut-kernels',
+  'liquid-glucose-india': 'liquid-glucose',
 };
 
 const categoryMap: Record<string, string> = {
@@ -36,15 +42,16 @@ export default function ProductLanding() {
   const slug = params?.slug ?? '';
 
   const landing = productLandings.find(l => l.slug === slug);
+  const landingProduct = products.find(product => product.id === landingProductIds[slug]);
+  const productImage = landingProduct ? getProductImage(landingProduct) : undefined;
+  const landingImageUrl = productImage
+    ? `https://www.sveeint.com${productImage.src1200}`
+    : 'https://www.sveeint.com/images/categories/grains.jpg';
 
   useEffect(() => {
     if (!landing) return;
 
     document.title = landing.metaTitle[language];
-    const img = imageMap[landing.imageKey] ?? contentImages.product2;
-    const imageUrl = img.startsWith('/')
-      ? `https://www.sveeint.com${img}`
-      : img;
 
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', landing.metaDescription[language]);
@@ -79,7 +86,7 @@ export default function ProductLanding() {
       name: landing.h1[language],
       description: landing.metaDescription[language],
       category: categoryMap[slug] ?? 'Agro commodity sourcing support',
-      image: imageUrl,
+      image: landingImageUrl,
       provider: {
         '@type': 'Organization',
         name: 'PT Svee International',
@@ -110,11 +117,10 @@ export default function ProductLanding() {
       cleanup('ld-product');
       cleanup('ld-faq');
     };
-  }, [language, landing, slug]);
+  }, [language, landing, landingImageUrl, slug]);
 
   if (!landing) return null;
 
-  const img = imageMap[landing.imageKey] ?? contentImages.product2;
   const waMsg = landing.waMessage[language];
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
   const specs = landing.specs[language];
@@ -175,10 +181,16 @@ export default function ProductLanding() {
             </div>
 
             <div className="relative image-treatment overflow-hidden aspect-[5/4] order-1 lg:order-2">
-              <img
-                src={img}
+              <ResponsiveImage
+                src={productImage?.src ?? '/images/categories/grains.jpg'}
+                srcSet={productImage?.srcSet}
+                sizes="(min-width: 1024px) 52vw, 100vw"
                 alt={landing.h1.en}
+                width={productImage?.width ?? 1200}
+                height={productImage?.height ?? 800}
                 className="w-full h-full object-cover"
+                loading="eager"
+                fetchPriority="high"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4 right-4">

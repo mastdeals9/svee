@@ -1,10 +1,9 @@
 import { useI18n } from '@/lib/i18n';
 import { Link } from 'wouter';
-import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
 import { categories } from '@/data/categories';
 import { products } from '@/data/products';
-import { contentImages } from '@/data/media';
+import { getCategoryImage, getProductImage } from '@/data/product-images';
+import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 import { getWhatsAppUrl } from '@/components/WhatsAppFAB';
 import { ArrowRight, CircleCheck as CheckCircle2, MessageCircle, Package, Wheat } from 'lucide-react';
 import type { Language, Product, ProductCategory } from '@shared/schema';
@@ -51,32 +50,6 @@ const priorityProductIds = [
   'dap',
 ];
 
-const categoryImageMap: Record<string, string> = {
-  'animal-feed': contentImages.product2,
-  grains: contentImages.product2,
-  rice: contentImages.banner2,
-  oilseeds: contentImages.product3,
-  pulses: contentImages.banner1,
-  spices: contentImages.product1,
-  'food-ingredients': contentImages.banner3,
-  'edible-oils': contentImages.product3,
-  fertilizer: contentImages.banner2,
-};
-
-const productImageMap: Record<string, string> = {
-  'soybean-meal': contentImages.product3,
-  'rapeseed-meal': contentImages.product3,
-  'rice-ddgs': contentImages.banner2,
-  'yellow-maize-feed': contentImages.product2,
-  'corn-grits': contentImages.product2,
-  'maize-grits': contentImages.product2,
-  'rice-grits': contentImages.banner2,
-  'groundnut-kernels': contentImages.product3,
-  'sesame-seeds': contentImages.product3,
-  'liquid-glucose': contentImages.banner3,
-  dap: contentImages.banner2,
-};
-
 export function categoryPath(categoryId: string) {
   return `/products/${categoryPathMap[categoryId] ?? categoryId}`;
 }
@@ -104,16 +77,18 @@ function typicalUse(product: Product, language: Language) {
 }
 
 function CategoryOverviewCard({ category, language }: { category: ProductCategory; language: Language }) {
-  const image = categoryImageMap[category.id] ?? contentImages.product2;
+  const image = getCategoryImage(category.id);
   const count = products.filter(product => product.categoryId === category.id).length;
 
   return (
     <Link href={categoryPath(category.id)}>
       <article className="group bg-white border border-[#ede8e0] rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden h-full cursor-pointer">
         <div className="aspect-[16/10] overflow-hidden bg-[#f9f6f1] relative">
-          <img
+          <ResponsiveImage
             src={image}
             alt={category.name[language]}
+            width={800}
+            height={500}
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#1A4A9E]/40 to-transparent" />
@@ -140,7 +115,7 @@ function CategoryOverviewCard({ category, language }: { category: ProductCategor
 
 export function ProductCatalogCard({ product, language }: { product: Product; language: Language }) {
   const category = categories.find(cat => cat.id === product.categoryId);
-  const image = productImageMap[product.id] ?? categoryImageMap[product.categoryId] ?? contentImages.product2;
+  const image = getProductImage(product);
   const origin = specLine(product, language, language === 'en' ? 'Origin' : 'Asal')
     || (language === 'en' ? 'Confirmed per enquiry' : 'Dikonfirmasi per permintaan');
   const spec = firstSpec(product, language);
@@ -151,9 +126,13 @@ export function ProductCatalogCard({ product, language }: { product: Product; la
   return (
     <article className="group bg-white border border-[#ede8e0] rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5 overflow-hidden">
       <div className="aspect-[16/9] overflow-hidden bg-[#f9f6f1] relative">
-        <img
-          src={image}
+        <ResponsiveImage
+          src={image.src}
+          srcSet={image.srcSet}
+          sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           alt={product.name[language]}
+          width={image.width}
+          height={image.height}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
         />
         {product.featured && (
