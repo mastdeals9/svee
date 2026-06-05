@@ -1,7 +1,8 @@
 import { useI18n } from '@/lib/i18n';
 import { Link } from 'wouter';
 import { Award, CircleCheck as CheckCircle2, Globe as Globe2, Truck, ShieldCheck, ArrowRight, Users, FileText, MessageSquare } from 'lucide-react';
-import { heroImages, contentImages } from '@/data/media';
+import { heroImages, contentImages, imageAlt, responsiveSet } from '@/data/media';
+import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 import { getWhatsAppUrl } from '@/components/WhatsAppFAB';
 
 function WhatsAppIcon({ className = 'h-4 w-4' }: { className?: string }) {
@@ -175,8 +176,12 @@ export default function About() {
               </div>
             </div>
             <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
-              <img src={contentImages.about} alt="Agro commodity sourcing for Indonesian buyers"
-                className="w-full h-full object-cover" />
+              <ResponsiveImage
+                src={contentImages.sustainability}
+                {...responsiveSet(contentImages.sustainability)}
+                alt={imageAlt(contentImages.sustainability, 'Responsible sourcing and sustainable agriculture')}
+                className="w-full h-full object-cover"
+              />
               <div className="absolute inset-0 bg-gradient-to-t from-[#1A4A9E]/70 via-[#1A4A9E]/10 to-transparent" />
             </div>
           </div>

@@ -2,7 +2,8 @@ import { useI18n } from '@/lib/i18n';
 import { Link } from 'wouter';
 import { ArrowRight, Award, Package, Truck, Clock, ShieldCheck, FileText, CircleCheck as CheckCircle2, Globe as Globe2, ChevronRight, Users, Star, Leaf, ChartBar as BarChart3, MapPin } from 'lucide-react';
 import { services as allServices } from '@/data/services';
-import { heroImages, sectionBackgrounds, contentImages } from '@/data/media';
+import { heroImages, sectionBackgrounds, contentImages, imageAlt, responsiveSet } from '@/data/media';
+import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 import { useEffect, useRef, useState } from 'react';
 
 const WHATSAPP_NUMBER = '6281510551111';
@@ -72,20 +73,20 @@ export default function Home() {
 
   const productCategories = [
     {
-      img: contentImages.product2,
+      img: '/images/categories/animal-feed.jpg',
       label: language === 'en' ? 'Animal Feed Ingredients' : 'Bahan Baku Pakan Ternak',
       desc: language === 'en' ? 'SBM · Rice DDGS · Rapeseed Meal · Yellow Maize' : 'SBM · Rice DDGS · Rapeseed Meal · Jagung',
       href: '/products/animal-feed-ingredients',
       badge: language === 'en' ? 'Priority' : 'Prioritas',
     },
     {
-      img: contentImages.product2,
+      img: '/images/categories/grains.jpg',
       label: language === 'en' ? 'Grains & Corn Products' : 'Produk Jagung & Biji-bijian',
       desc: language === 'en' ? 'Maize Grits · Corn Flour · Wheat · Barley' : 'Maize Grits · Corn Flour · Gandum · Barley',
       href: '/products/grains-corn-products',
     },
     {
-      img: contentImages.product3,
+      img: '/images/categories/oilseeds.jpg',
       label: language === 'en' ? 'Oilseeds & Kernels' : 'Biji Minyak & Kernel',
       desc: language === 'en' ? 'Groundnut HPS · Sesame Seeds · Soybeans' : 'Kacang Tanah HPS · Wijen · Kedelai',
       href: '/products/oilseeds-kernels',
@@ -97,13 +98,13 @@ export default function Home() {
       href: '/products/pulses-beans',
     },
     {
-      img: contentImages.product1,
+      img: '/images/categories/spices.jpg',
       label: language === 'en' ? 'Spices from India' : 'Rempah-rempah dari India',
       desc: language === 'en' ? 'Red Chilli · Turmeric · Cumin · Coriander' : 'Cabai Merah · Kunyit · Jintan · Ketumbar',
       href: '/products/spices',
     },
     {
-      img: contentImages.banner3,
+      img: '/images/categories/food-ingredients.jpg',
       label: language === 'en' ? 'Food Ingredients' : 'Bahan Pangan',
       desc: language === 'en' ? 'Liquid Glucose · Corn Flour · Rice Flour' : 'Liquid Glucose · Corn Flour · Tepung Beras',
       href: '/products/food-ingredients-sweeteners',
@@ -138,8 +139,15 @@ export default function Home() {
       {/* ── HERO — cinematic full-bleed ── */}
       <section className="relative h-[70vh] min-h-[480px] max-h-[640px] overflow-hidden">
         {/* Full-bleed image */}
-        <img src={heroImages.main} alt="Agro commodity sourcing"
-          className="absolute inset-0 w-full h-full object-cover" />
+        <ResponsiveImage
+          src={heroImages.main}
+          {...responsiveSet(heroImages.main)}
+          alt={imageAlt(heroImages.main, 'Agro commodity sourcing')}
+          loading="eager"
+          // @ts-expect-error fetchpriority is a valid HTML attribute
+          fetchpriority="high"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
         {/* Gradient overlays */}
         <div className="absolute inset-0 bg-gradient-to-t from-[#1A4A9E]/95 via-[#1A4A9E]/50 to-[#1A4A9E]/20" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#1A4A9E]/60 to-transparent" />
@@ -251,8 +259,12 @@ export default function Home() {
                 <div className="group relative overflow-hidden rounded-2xl cursor-pointer bg-white shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-[#ede8e0]"
                   data-testid={`category-card-${i}`}>
                   <div className="relative overflow-hidden aspect-[16/10]">
-                    <img src={cat.img} alt={cat.label}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                    <ResponsiveImage
+                      src={cat.img}
+                      {...responsiveSet(cat.img)}
+                      alt={imageAlt(cat.img, cat.label)}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#1A4A9E]/85 via-[#1A4A9E]/25 to-transparent" />
                     {cat.badge && (
                       <div className="absolute top-3 left-3">
@@ -318,8 +330,12 @@ export default function Home() {
         <div className="site-container">
           <div className="grid lg:grid-cols-[auto_1fr] gap-8 items-center">
             <div className="relative overflow-hidden rounded-2xl shadow-lg aspect-video lg:w-80">
-              <img src={contentImages.about} alt="PT Svee International"
-                className="w-full h-full object-cover" />
+              <ResponsiveImage
+                src={contentImages.about}
+                {...responsiveSet(contentImages.about)}
+                alt={imageAlt(contentImages.about, 'PT Svee International — sustainable sourcing')}
+                className="w-full h-full object-cover"
+              />
               <div className="absolute inset-0 bg-gradient-to-t from-[#1A4A9E]/60 to-transparent" />
             </div>
             <div className="space-y-3">

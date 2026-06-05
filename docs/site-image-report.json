@@ -1,0 +1,444 @@
+{
+  "generatedAt": "2026-06-05T18:04:41.127Z",
+  "totalSourceBytes": 13551027,
+  "totalOutputBytes": 11054480,
+  "slots": [
+    {
+      "slot": "hero/home-hero",
+      "source": "ChatGPT Image May 22, 2026, 03_42_21 PM (1).jpg",
+      "sourceBytes": 591396,
+      "outputs": [
+        {
+          "file": "client/public/images/hero/home-hero-400.webp",
+          "bytes": 17448
+        },
+        {
+          "file": "client/public/images/hero/home-hero-800.webp",
+          "bytes": 57318
+        },
+        {
+          "file": "client/public/images/hero/home-hero-1200.webp",
+          "bytes": 108276
+        },
+        {
+          "file": "client/public/images/hero/home-hero.jpg",
+          "bytes": 206598
+        }
+      ]
+    },
+    {
+      "slot": "hero/products-hero",
+      "source": "ChatGPT Image May 22, 2026, 03_42_22 PM (4).jpg",
+      "sourceBytes": 838941,
+      "outputs": [
+        {
+          "file": "client/public/images/hero/products-hero-400.webp",
+          "bytes": 26062
+        },
+        {
+          "file": "client/public/images/hero/products-hero-800.webp",
+          "bytes": 97318
+        },
+        {
+          "file": "client/public/images/hero/products-hero-1200.webp",
+          "bytes": 197238
+        },
+        {
+          "file": "client/public/images/hero/products-hero.jpg",
+          "bytes": 324804
+        }
+      ]
+    },
+    {
+      "slot": "hero/hero-food",
+      "source": "ChatGPT Image May 22, 2026, 03_42_24 PM (10).jpg",
+      "sourceBytes": 671885,
+      "outputs": [
+        {
+          "file": "client/public/images/hero/hero-food-400.webp",
+          "bytes": 29356
+        },
+        {
+          "file": "client/public/images/hero/hero-food-800.webp",
+          "bytes": 92202
+        },
+        {
+          "file": "client/public/images/hero/hero-food-1200.webp",
+          "bytes": 171196
+        },
+        {
+          "file": "client/public/images/hero/hero-food.jpg",
+          "bytes": 273478
+        }
+      ]
+    },
+    {
+      "slot": "about/sustainability",
+      "source": "about-team.jpg",
+      "sourceBytes": 465366,
+      "outputs": [
+        {
+          "file": "client/public/images/about/sustainability-400.webp",
+          "bytes": 14478
+        },
+        {
+          "file": "client/public/images/about/sustainability-800.webp",
+          "bytes": 41742
+        },
+        {
+          "file": "client/public/images/about/sustainability-1200.webp",
+          "bytes": 77768
+        },
+        {
+          "file": "client/public/images/about/sustainability.jpg",
+          "bytes": 152126
+        }
+      ]
+    },
+    {
+      "slot": "banners/port-shipment",
+      "source": "ChatGPT Image May 22, 2026, 03_42_21 PM (2).jpg",
+      "sourceBytes": 705154,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/port-shipment-400.webp",
+          "bytes": 24902
+        },
+        {
+          "file": "client/public/images/banners/port-shipment-800.webp",
+          "bytes": 86760
+        },
+        {
+          "file": "client/public/images/banners/port-shipment-1200.webp",
+          "bytes": 167400
+        },
+        {
+          "file": "client/public/images/banners/port-shipment.jpg",
+          "bytes": 278809
+        }
+      ]
+    },
+    {
+      "slot": "banners/cta-story",
+      "source": "ChatGPT Image May 22, 2026, 03_42_22 PM (4).jpg",
+      "sourceBytes": 838941,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/cta-story-400.webp",
+          "bytes": 26062
+        },
+        {
+          "file": "client/public/images/banners/cta-story-800.webp",
+          "bytes": 97318
+        },
+        {
+          "file": "client/public/images/banners/cta-story-1200.webp",
+          "bytes": 197238
+        },
+        {
+          "file": "client/public/images/banners/cta-story.jpg",
+          "bytes": 324804
+        }
+      ]
+    },
+    {
+      "slot": "banners/cta-services",
+      "source": "ChatGPT Image May 22, 2026, 03_42_21 PM (2).jpg",
+      "sourceBytes": 705154,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/cta-services-400.webp",
+          "bytes": 24902
+        },
+        {
+          "file": "client/public/images/banners/cta-services-800.webp",
+          "bytes": 86760
+        },
+        {
+          "file": "client/public/images/banners/cta-services-1200.webp",
+          "bytes": 167400
+        },
+        {
+          "file": "client/public/images/banners/cta-services.jpg",
+          "bytes": 278809
+        }
+      ]
+    },
+    {
+      "slot": "banners/cta-trust",
+      "source": "ChatGPT Image May 22, 2026, 03_42_21 PM (1).jpg",
+      "sourceBytes": 591396,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/cta-trust-400.webp",
+          "bytes": 17448
+        },
+        {
+          "file": "client/public/images/banners/cta-trust-800.webp",
+          "bytes": 57318
+        },
+        {
+          "file": "client/public/images/banners/cta-trust-1200.webp",
+          "bytes": 108276
+        },
+        {
+          "file": "client/public/images/banners/cta-trust.jpg",
+          "bytes": 206598
+        }
+      ]
+    },
+    {
+      "slot": "banners/warehouse",
+      "source": "ChatGPT Image May 22, 2026, 03_42_22 PM (4).jpg",
+      "sourceBytes": 838941,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/warehouse-400.webp",
+          "bytes": 26062
+        },
+        {
+          "file": "client/public/images/banners/warehouse-800.webp",
+          "bytes": 97318
+        },
+        {
+          "file": "client/public/images/banners/warehouse-1200.webp",
+          "bytes": 197238
+        },
+        {
+          "file": "client/public/images/banners/warehouse.jpg",
+          "bytes": 324804
+        }
+      ]
+    },
+    {
+      "slot": "banners/rice",
+      "source": "ChatGPT Image May 22, 2026, 03_42_23 PM (7).jpg",
+      "sourceBytes": 617868,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/rice-400.webp",
+          "bytes": 28308
+        },
+        {
+          "file": "client/public/images/banners/rice-800.webp",
+          "bytes": 78604
+        },
+        {
+          "file": "client/public/images/banners/rice-1200.webp",
+          "bytes": 136722
+        },
+        {
+          "file": "client/public/images/banners/rice.jpg",
+          "bytes": 238203
+        }
+      ]
+    },
+    {
+      "slot": "banners/spices",
+      "source": "ChatGPT Image May 22, 2026, 03_42_24 PM (9).jpg",
+      "sourceBytes": 782971,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/spices-400.webp",
+          "bytes": 39244
+        },
+        {
+          "file": "client/public/images/banners/spices-800.webp",
+          "bytes": 121824
+        },
+        {
+          "file": "client/public/images/banners/spices-1200.webp",
+          "bytes": 217958
+        },
+        {
+          "file": "client/public/images/banners/spices.jpg",
+          "bytes": 327716
+        }
+      ]
+    },
+    {
+      "slot": "banners/grains",
+      "source": "ChatGPT Image May 22, 2026, 03_42_23 PM (6).jpg",
+      "sourceBytes": 792699,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/grains-400.webp",
+          "bytes": 37234
+        },
+        {
+          "file": "client/public/images/banners/grains-800.webp",
+          "bytes": 126318
+        },
+        {
+          "file": "client/public/images/banners/grains-1200.webp",
+          "bytes": 230266
+        },
+        {
+          "file": "client/public/images/banners/grains.jpg",
+          "bytes": 340072
+        }
+      ]
+    },
+    {
+      "slot": "banners/oilseeds",
+      "source": "ChatGPT Image May 22, 2026, 03_42_23 PM (8).jpg",
+      "sourceBytes": 710018,
+      "outputs": [
+        {
+          "file": "client/public/images/banners/oilseeds-400.webp",
+          "bytes": 34380
+        },
+        {
+          "file": "client/public/images/banners/oilseeds-800.webp",
+          "bytes": 101290
+        },
+        {
+          "file": "client/public/images/banners/oilseeds-1200.webp",
+          "bytes": 175400
+        },
+        {
+          "file": "client/public/images/banners/oilseeds.jpg",
+          "bytes": 283924
+        }
+      ]
+    },
+    {
+      "slot": "categories/animal-feed",
+      "source": "ChatGPT Image May 22, 2026, 03_42_22 PM (5).jpg",
+      "sourceBytes": 824856,
+      "outputs": [
+        {
+          "file": "client/public/images/categories/animal-feed-400.webp",
+          "bytes": 38554
+        },
+        {
+          "file": "client/public/images/categories/animal-feed-800.webp",
+          "bytes": 130738
+        },
+        {
+          "file": "client/public/images/categories/animal-feed-1200.webp",
+          "bytes": 246784
+        },
+        {
+          "file": "client/public/images/categories/animal-feed.jpg",
+          "bytes": 353612
+        }
+      ]
+    },
+    {
+      "slot": "categories/grains",
+      "source": "ChatGPT Image May 22, 2026, 03_42_23 PM (6).jpg",
+      "sourceBytes": 792699,
+      "outputs": [
+        {
+          "file": "client/public/images/categories/grains-400.webp",
+          "bytes": 37234
+        },
+        {
+          "file": "client/public/images/categories/grains-800.webp",
+          "bytes": 126318
+        },
+        {
+          "file": "client/public/images/categories/grains-1200.webp",
+          "bytes": 230266
+        },
+        {
+          "file": "client/public/images/categories/grains.jpg",
+          "bytes": 340072
+        }
+      ]
+    },
+    {
+      "slot": "categories/rice",
+      "source": "ChatGPT Image May 22, 2026, 03_42_23 PM (7).jpg",
+      "sourceBytes": 617868,
+      "outputs": [
+        {
+          "file": "client/public/images/categories/rice-400.webp",
+          "bytes": 28308
+        },
+        {
+          "file": "client/public/images/categories/rice-800.webp",
+          "bytes": 78604
+        },
+        {
+          "file": "client/public/images/categories/rice-1200.webp",
+          "bytes": 136722
+        },
+        {
+          "file": "client/public/images/categories/rice.jpg",
+          "bytes": 238203
+        }
+      ]
+    },
+    {
+      "slot": "categories/oilseeds",
+      "source": "ChatGPT Image May 22, 2026, 03_42_23 PM (8).jpg",
+      "sourceBytes": 710018,
+      "outputs": [
+        {
+          "file": "client/public/images/categories/oilseeds-400.webp",
+          "bytes": 34380
+        },
+        {
+          "file": "client/public/images/categories/oilseeds-800.webp",
+          "bytes": 101290
+        },
+        {
+          "file": "client/public/images/categories/oilseeds-1200.webp",
+          "bytes": 175400
+        },
+        {
+          "file": "client/public/images/categories/oilseeds.jpg",
+          "bytes": 283924
+        }
+      ]
+    },
+    {
+      "slot": "categories/spices",
+      "source": "ChatGPT Image May 22, 2026, 03_42_24 PM (9).jpg",
+      "sourceBytes": 782971,
+      "outputs": [
+        {
+          "file": "client/public/images/categories/spices-400.webp",
+          "bytes": 39244
+        },
+        {
+          "file": "client/public/images/categories/spices-800.webp",
+          "bytes": 121824
+        },
+        {
+          "file": "client/public/images/categories/spices-1200.webp",
+          "bytes": 217958
+        },
+        {
+          "file": "client/public/images/categories/spices.jpg",
+          "bytes": 327716
+        }
+      ]
+    },
+    {
+      "slot": "categories/food-ingredients",
+      "source": "ChatGPT Image May 22, 2026, 03_42_24 PM (10).jpg",
+      "sourceBytes": 671885,
+      "outputs": [
+        {
+          "file": "client/public/images/categories/food-ingredients-400.webp",
+          "bytes": 29356
+        },
+        {
+          "file": "client/public/images/categories/food-ingredients-800.webp",
+          "bytes": 92202
+        },
+        {
+          "file": "client/public/images/categories/food-ingredients-1200.webp",
+          "bytes": 171196
+        },
+        {
+          "file": "client/public/images/categories/food-ingredients.jpg",
+          "bytes": 273478
+        }
+      ]
+    }
+  ]
+}

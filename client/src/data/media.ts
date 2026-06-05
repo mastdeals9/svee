@@ -1,72 +1,86 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // SITE IMAGES — local images live in client/public/images/
 //
-// Images marked with "→ UPLOAD" are placeholders waiting for your files.
-// Drop the file into the listed path and the site will use it automatically.
-//
-// Files you need to upload:
-//   /images/hero/home-hero.jpg         → main homepage hero
-//   /images/hero/about-hero.jpg        → about page hero
-//   /images/hero/products-hero.jpg     → products page hero
-//   /images/hero/hero-food.jpg         → food section image
-//   /images/about/team.jpg             → team / about image
-//   /images/banners/port-shipment.jpg  → port/shipment banner
-//   /images/banners/warehouse.jpg      → warehouse banner
-//   /images/banners/cta-trust.jpg      → trust CTA banner
-//   /images/banners/cta-services.jpg   → services CTA banner
-//   /images/banners/cta-story.jpg      → story CTA banner
-//   /images/categories/grains.jpg      → ✓ already uploaded
-//   /images/categories/oilseeds.jpg    → ✓ already uploaded
-//   /images/categories/spices.jpg      → ✓ already uploaded
-//   /images/icons/logo.png             → ✓ already uploaded
+// Each slot below points to a real file on disk. WebP responsive variants
+// (400/800/1200) are co-located next to the .jpg fallback and consumed via
+// the responsiveSet() helper for use with <picture> / srcSet.
 // ─────────────────────────────────────────────────────────────────────────────
 
-// Temporary Pexels placeholders — replace with your own uploads above
-const PH = {
-  grain:     'https://images.pexels.com/photos/326082/pexels-photo-326082.jpeg?auto=compress&cs=tinysrgb&w=1600',
-  spice:     'https://images.pexels.com/photos/2802527/pexels-photo-2802527.jpeg?auto=compress&cs=tinysrgb&w=1600',
-  oilseed:   'https://images.pexels.com/photos/4110251/pexels-photo-4110251.jpeg?auto=compress&cs=tinysrgb&w=1600',
-  port:      'https://images.pexels.com/photos/1427541/pexels-photo-1427541.jpeg?auto=compress&cs=tinysrgb&w=1600',
-  warehouse: 'https://images.pexels.com/photos/4481326/pexels-photo-4481326.jpeg?auto=compress&cs=tinysrgb&w=1600',
-  team:      'https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1200',
-};
-
 export const heroImages = {
-  main:      '/images/hero/home-hero.jpg',      // → UPLOAD your hero image here
-  secondary: '/images/hero/products-hero.jpg',  // → UPLOAD
+  main:      '/images/hero/home-hero.jpg',
+  secondary: '/images/hero/products-hero.jpg',
   tertiary:  '/images/hero/home-hero.jpg',
-  contact:   PH.port,
-  about:     '/images/hero/about-hero.jpg',     // → UPLOAD
-  food:      '/images/hero/hero-food.jpg',      // → UPLOAD
+  contact:   '/images/banners/port-shipment.jpg',
+  about:     '/images/hero/about-hero.jpg',
+  food:      '/images/hero/hero-food.jpg',
 };
 
 export const sectionBackgrounds = {
-  trust:     '/images/banners/cta-trust.jpg',     // → UPLOAD
-  services:  '/images/banners/cta-services.jpg',  // → UPLOAD
-  story:     '/images/banners/cta-story.jpg',     // → UPLOAD
-  port:      '/images/banners/port-shipment.jpg', // → UPLOAD
-  warehouse: '/images/banners/warehouse.jpg',     // → UPLOAD
+  trust:     '/images/banners/cta-trust.jpg',
+  services:  '/images/banners/cta-services.jpg',
+  story:     '/images/banners/cta-story.jpg',
+  port:      '/images/banners/port-shipment.jpg',
+  warehouse: '/images/banners/warehouse.jpg',
 };
 
 export const contentImages = {
-  about:    '/images/about/team.jpg',          // → UPLOAD
-  product1: '/images/categories/spices.jpg',   // ✓ uploaded
-  product2: '/images/categories/grains.jpg',   // ✓ uploaded
-  product3: '/images/categories/oilseeds.jpg', // ✓ uploaded
-  banner1:  '/images/banners/spices.jpg',      // ✓ uploaded (banner-spices copy)
-  banner2:  '/images/banners/grains.jpg',      // ✓ uploaded (banner-grains copy)
-  banner3:  '/images/banners/oilseeds.jpg',    // ✓ uploaded (banner-oilseeds copy)
+  about:         '/images/about/sustainability.jpg',
+  sustainability:'/images/about/sustainability.jpg',
+  product1:      '/images/categories/spices.jpg',
+  product2:      '/images/categories/grains.jpg',
+  product3:      '/images/categories/oilseeds.jpg',
+  banner1:       '/images/banners/spices.jpg',
+  banner2:       '/images/banners/rice.jpg',
+  banner3:       '/images/categories/food-ingredients.jpg',
 };
 
 export const categoryImages: Record<string, string> = {
-  'animal-feed':      '/images/categories/grains.jpg',
+  'animal-feed':      '/images/categories/animal-feed.jpg',
   'grains':           '/images/categories/grains.jpg',
-  'rice':             '/images/categories/grains.jpg',
+  'rice':             '/images/categories/rice.jpg',
   'oilseeds':         '/images/categories/oilseeds.jpg',
-  'pulses':           '/images/categories/oilseeds.jpg',
-  'specialty-flours': '/images/categories/grains.jpg',
+  'pulses':           '/images/categories/oilseeds.jpg', // placeholder — awaiting dedicated pulses imagery
+  'specialty-flours': '/images/categories/food-ingredients.jpg',
   'spices':           '/images/categories/spices.jpg',
-  'food-ingredients': '/images/categories/spices.jpg',
-  'edible-oils':      '/images/categories/oilseeds.jpg',
+  'food-ingredients': '/images/categories/food-ingredients.jpg',
+  'edible-oils':      '/images/categories/food-ingredients.jpg',
   'fertilizer':       '/images/categories/grains.jpg',
 };
+
+// SEO-friendly alt text for each site image slot.
+export const imageAlts: Record<string, string> = {
+  '/images/hero/home-hero.jpg':           'Global commodity sourcing and trading services — spices and grains with shipping port in background',
+  '/images/hero/products-hero.jpg':       'Agro commodity product range sourced from India for export to Indonesia',
+  '/images/hero/hero-food.jpg':           'Food ingredients and sweeteners for Indonesian food manufacturers',
+  '/images/hero/about-hero.jpg':          'PT Svee International — agro commodity sourcing partner',
+  '/images/about/sustainability.jpg':     'Responsible sourcing and sustainable agriculture — hand holding soil and seedling',
+  '/images/banners/port-shipment.jpg':    'Container ship at port — global logistics and export shipment',
+  '/images/banners/cta-trust.jpg':        'Trusted agro commodity sourcing from India to Indonesia',
+  '/images/banners/cta-services.jpg':     'Export, import and logistics services for agro commodities',
+  '/images/banners/cta-story.jpg':        'Wide range of grains, spices and pulses sourced from India',
+  '/images/banners/warehouse.jpg':        'Agro commodity sourcing and warehousing across categories',
+  '/images/banners/rice.jpg':             'Rice and milled products for export to Indonesia',
+  '/images/banners/spices.jpg':           'Indian spices for food manufacturers and importers in Indonesia',
+  '/images/banners/grains.jpg':           'Grains and corn products sourced from India',
+  '/images/banners/oilseeds.jpg':         'Oilseeds and kernels — peanuts, sesame, soybeans, sunflower',
+  '/images/categories/animal-feed.jpg':   'Animal feed ingredients sourced from India',
+  '/images/categories/grains.jpg':        'Grains and corn products for export to Indonesia',
+  '/images/categories/rice.jpg':          'Rice and milled products for export to Indonesia',
+  '/images/categories/oilseeds.jpg':      'Oilseeds and kernels for oil extraction and food processing',
+  '/images/categories/spices.jpg':        'Indian spices — red chilli, turmeric, coriander, pepper, fenugreek',
+  '/images/categories/food-ingredients.jpg': 'Food ingredients and sweeteners — flour, liquid glucose, rice and corn',
+};
+
+export function imageAlt(path: string, fallback = ''): string {
+  return imageAlts[path] ?? fallback;
+}
+
+// Build a responsive srcSet (WebP) for any /images/<dir>/<name>.jpg slot.
+// Expects sibling files <name>-400.webp, <name>-800.webp, <name>-1200.webp.
+export function responsiveSet(path: string): { srcSet: string; sizes: string } {
+  const base = path.replace(/\.jpe?g$/i, '');
+  return {
+    srcSet: `${base}-400.webp 400w, ${base}-800.webp 800w, ${base}-1200.webp 1200w`,
+    sizes: '(min-width: 1280px) 1200px, (min-width: 768px) 800px, 100vw',
+  };
+}

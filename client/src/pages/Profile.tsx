@@ -1,7 +1,8 @@
 import { useI18n } from '@/lib/i18n';
 import { Link } from 'wouter';
 import { Building2, Package, Globe as Globe2, Quote, MapPin, ArrowRight, FileText, Ship, TrendingUp, CircleCheck as CheckCircle2 } from 'lucide-react';
-import { contentImages, sectionBackgrounds } from '@/data/media';
+import { contentImages, sectionBackgrounds, imageAlt, responsiveSet } from '@/data/media';
+import { ResponsiveImage } from '@/components/common/ResponsiveImage';
 
 const WHATSAPP_NUMBER = '6281510551111';
 
@@ -60,7 +61,12 @@ export default function Profile() {
         <div className="absolute inset-0 opacity-[0.04]"
           style={{ backgroundImage: 'repeating-linear-gradient(45deg, white 0, white 1px, transparent 0, transparent 50%)', backgroundSize: '20px 20px' }} />
         <div className="absolute right-0 top-0 w-1/2 h-full overflow-hidden hidden lg:block">
-          <img src={contentImages.about} alt="" className="w-full h-full object-cover opacity-15" />
+          <ResponsiveImage
+            src={contentImages.sustainability}
+            {...responsiveSet(contentImages.sustainability)}
+            alt=""
+            className="w-full h-full object-cover opacity-15"
+          />
           <div className="absolute inset-0 bg-gradient-to-r from-[#1A4A9E] via-[#1A4A9E]/60 to-transparent" />
         </div>
         <div className="relative site-container z-10">
