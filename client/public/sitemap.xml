@@ -1,318 +1,706 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- ── Core pages ─────────────────────────────────────────────────────── -->
   <url>
     <loc>https://www.sveeint.com/</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/about</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/about" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/profile</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/profile" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/profile" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/services</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/services" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/services" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/import-support</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/import-support" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/import-support" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/import-support" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/contact</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/contact" />
   </url>
-
-  <!-- ── Products index ────────────────────────────────────────────────── -->
   <url>
     <loc>https://www.sveeint.com/products</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products" />
   </url>
-
-  <!-- ── Product category pages ────────────────────────────────────────── -->
   <url>
-    <loc>https://www.sveeint.com/products/animal-feed</loc>
-    <lastmod>2026-05-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sveeint.com/products/grains</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/rice</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/grains-corn-products</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/oilseeds</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/rice-milled-products</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/rice-milled-products" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/rice-milled-products" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/rice-milled-products" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/pulses</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/oilseeds-kernels</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/oilseeds-kernels" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/oilseeds-kernels" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/oilseeds-kernels" />
   </url>
-
+  <url>
+    <loc>https://www.sveeint.com/products/pulses-beans</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/pulses-beans" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/pulses-beans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/pulses-beans" />
+  </url>
   <url>
     <loc>https://www.sveeint.com/products/specialty-flours</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/specialty-flours" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/specialty-flours" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/specialty-flours" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/spices</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/food-ingredients</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/food-ingredients-sweeteners</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/food-ingredients-sweeteners" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/food-ingredients-sweeteners" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/food-ingredients-sweeteners" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/edible-oils</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/edible-oils" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/edible-oils" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/edible-oils" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/fertilizer</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/fertilizers</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/fertilizers" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/fertilizers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/fertilizers" />
   </url>
-
-  <!-- ── SEO product landing pages (10 priority products) ─────────────── -->
   <url>
     <loc>https://www.sveeint.com/products/soybean-meal-soyameal-indonesia</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/soybean-meal-soyameal-indonesia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/soybean-meal-soyameal-indonesia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/soybean-meal-soyameal-indonesia" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/rice-ddgs-indonesia</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/rice-ddgs-indonesia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/rice-ddgs-indonesia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/rice-ddgs-indonesia" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/rapeseed-meal-canola-meal-indonesia</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/rapeseed-meal-canola-meal-indonesia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/rapeseed-meal-canola-meal-indonesia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/rapeseed-meal-canola-meal-indonesia" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/yellow-maize-feed-corn-indonesia</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/yellow-maize-feed-corn-indonesia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/yellow-maize-feed-corn-indonesia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/yellow-maize-feed-corn-indonesia" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/corn-grits-maize-grits-india</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/corn-grits-maize-grits-india" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/corn-grits-maize-grits-india" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/corn-grits-maize-grits-india" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/rice-grits-indonesia</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/rice-grits-indonesia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/rice-grits-indonesia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/rice-grits-indonesia" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/corn-flour-india</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/corn-flour-india" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/corn-flour-india" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/corn-flour-india" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/rice-flour-india</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/rice-flour-india" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/rice-flour-india" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/rice-flour-india" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/groundnut-kernels-peanuts-india</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/groundnut-kernels-peanuts-india" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/groundnut-kernels-peanuts-india" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/groundnut-kernels-peanuts-india" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/liquid-glucose-india</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/liquid-glucose-india" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/liquid-glucose-india" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/liquid-glucose-india" />
   </url>
-
-  <!-- ── Key product detail pages ──────────────────────────────────────── -->
   <url>
-    <loc>https://www.sveeint.com/products/animal-feed/soybean-meal</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients/soybean-meal</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients/soybean-meal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients/soybean-meal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients/soybean-meal" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/animal-feed/rice-ddgs</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients/rapeseed-meal</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients/rapeseed-meal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients/rapeseed-meal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients/rapeseed-meal" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/animal-feed/rapeseed-meal</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients/rice-ddgs</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients/rice-ddgs" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients/rice-ddgs" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients/rice-ddgs" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/animal-feed/yellow-maize-feed</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients/yellow-maize-feed</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients/yellow-maize-feed" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients/yellow-maize-feed" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients/yellow-maize-feed" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/animal-feed/corn-grits-feed</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients/groundnut-meal</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients/groundnut-meal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients/groundnut-meal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients/groundnut-meal" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients/wheat-bran</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients/wheat-bran" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients/wheat-bran" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients/wheat-bran" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients/sunflower-meal</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients/sunflower-meal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients/sunflower-meal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients/sunflower-meal" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/animal-feed-ingredients/rice-bran-doc</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/animal-feed-ingredients/rice-bran-doc" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/animal-feed-ingredients/rice-bran-doc" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/animal-feed-ingredients/rice-bran-doc" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/grains-corn-products/yellow-maize</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products/yellow-maize" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products/yellow-maize" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products/yellow-maize" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/grains/corn-grits</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/grains-corn-products/maize-grits</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products/maize-grits" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products/maize-grits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products/maize-grits" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/rice/rice-grits</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/grains-corn-products/flaking-grits</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products/flaking-grits" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products/flaking-grits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products/flaking-grits" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/grains-corn-products/corn-meal</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products/corn-meal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products/corn-meal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products/corn-meal" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/grains-corn-products/corn-flour</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products/corn-flour" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products/corn-flour" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products/corn-flour" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/grains-corn-products/wheat</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products/wheat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products/wheat" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products/wheat" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/grains-corn-products/barley</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products/barley" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products/barley" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products/barley" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/grains-corn-products/sorghum</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/grains-corn-products/sorghum" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/grains-corn-products/sorghum" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/grains-corn-products/sorghum" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/rice-milled-products/rice-grits</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/rice-milled-products/rice-grits" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/rice-milled-products/rice-grits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/rice-milled-products/rice-grits" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/grains/corn-flour</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/rice-milled-products/rice-flour</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/rice-milled-products/rice-flour" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/rice-milled-products/rice-flour" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/rice-milled-products/rice-flour" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/rice-milled-products/broken-rice</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/rice-milled-products/broken-rice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/rice-milled-products/broken-rice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/rice-milled-products/broken-rice" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/oilseeds-kernels/groundnut-kernels</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/oilseeds-kernels/groundnut-kernels" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/oilseeds-kernels/groundnut-kernels" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/oilseeds-kernels/groundnut-kernels" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/rice/rice-flour</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/oilseeds-kernels/sesame-seeds</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/oilseeds-kernels/sesame-seeds" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/oilseeds-kernels/sesame-seeds" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/oilseeds-kernels/sesame-seeds" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/oilseeds/groundnut-kernels</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/oilseeds-kernels/soybeans</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/oilseeds-kernels/soybeans" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/oilseeds-kernels/soybeans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/oilseeds-kernels/soybeans" />
   </url>
-
+  <url>
+    <loc>https://www.sveeint.com/products/oilseeds-kernels/rapeseed</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/oilseeds-kernels/rapeseed" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/oilseeds-kernels/rapeseed" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/oilseeds-kernels/rapeseed" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/oilseeds-kernels/sunflower-seeds</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/oilseeds-kernels/sunflower-seeds" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/oilseeds-kernels/sunflower-seeds" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/oilseeds-kernels/sunflower-seeds" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/pulses-beans/chickpeas</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/pulses-beans/chickpeas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/pulses-beans/chickpeas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/pulses-beans/chickpeas" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/pulses-beans/gram-grits</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/pulses-beans/gram-grits" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/pulses-beans/gram-grits" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/pulses-beans/gram-grits" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/pulses-beans/gram-flour</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/pulses-beans/gram-flour" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/pulses-beans/gram-flour" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/pulses-beans/gram-flour" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/pulses-beans/green-moong</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/pulses-beans/green-moong" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/pulses-beans/green-moong" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/pulses-beans/green-moong" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/pulses-beans/red-lentils</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/pulses-beans/red-lentils" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/pulses-beans/red-lentils" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/pulses-beans/red-lentils" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/pulses-beans/pigeon-peas</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/pulses-beans/pigeon-peas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/pulses-beans/pigeon-peas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/pulses-beans/pigeon-peas" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/pulses-beans/black-eyed-peas</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/pulses-beans/black-eyed-peas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/pulses-beans/black-eyed-peas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/pulses-beans/black-eyed-peas" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/specialty-flours/ragi-flour</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/specialty-flours/ragi-flour" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/specialty-flours/ragi-flour" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/specialty-flours/ragi-flour" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/specialty-flours/jowar-flour</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/specialty-flours/jowar-flour" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/specialty-flours/jowar-flour" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/specialty-flours/jowar-flour" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/specialty-flours/multigrain-flour</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/specialty-flours/multigrain-flour" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/specialty-flours/multigrain-flour" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/specialty-flours/multigrain-flour" />
+  </url>
   <url>
     <loc>https://www.sveeint.com/products/spices/red-chilli</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices/red-chilli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices/red-chilli" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices/red-chilli" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/spices/turmeric</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices/turmeric" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices/turmeric" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices/turmeric" />
   </url>
-
   <url>
     <loc>https://www.sveeint.com/products/spices/cumin-seeds</loc>
-    <lastmod>2026-05-18</lastmod>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices/cumin-seeds" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices/cumin-seeds" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices/cumin-seeds" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/spices/coriander-seeds</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices/coriander-seeds" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices/coriander-seeds" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices/coriander-seeds" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/spices/black-pepper</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices/black-pepper" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices/black-pepper" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices/black-pepper" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/spices/fenugreek</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices/fenugreek" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices/fenugreek" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices/fenugreek" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/spices/fennel-seeds</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices/fennel-seeds" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices/fennel-seeds" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices/fennel-seeds" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/spices/mustard-seeds</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/spices/mustard-seeds" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/spices/mustard-seeds" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/spices/mustard-seeds" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/food-ingredients-sweeteners/liquid-glucose</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/food-ingredients-sweeteners/liquid-glucose" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/food-ingredients-sweeteners/liquid-glucose" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/food-ingredients-sweeteners/liquid-glucose" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/food-ingredients/liquid-glucose</loc>
-    <lastmod>2026-05-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.sveeint.com/products/pulses/green-moong</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/food-ingredients-sweeteners/corn-flour-food</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/food-ingredients-sweeteners/corn-flour-food" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/food-ingredients-sweeteners/corn-flour-food" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/food-ingredients-sweeteners/corn-flour-food" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/pulses/chickpeas</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/food-ingredients-sweeteners/rice-flour-food</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/food-ingredients-sweeteners/rice-flour-food" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/food-ingredients-sweeteners/rice-flour-food" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/food-ingredients-sweeteners/rice-flour-food" />
   </url>
-
   <url>
-    <loc>https://www.sveeint.com/products/fertilizer/dap</loc>
-    <lastmod>2026-05-18</lastmod>
+    <loc>https://www.sveeint.com/products/edible-oils/palm-oil</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/edible-oils/palm-oil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/edible-oils/palm-oil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/edible-oils/palm-oil" />
   </url>
-
+  <url>
+    <loc>https://www.sveeint.com/products/edible-oils/groundnut-oil</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/edible-oils/groundnut-oil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/edible-oils/groundnut-oil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/edible-oils/groundnut-oil" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/edible-oils/soybean-oil</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/edible-oils/soybean-oil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/edible-oils/soybean-oil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/edible-oils/soybean-oil" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/fertilizers/dap</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/fertilizers/dap" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/fertilizers/dap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/fertilizers/dap" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/fertilizers/urea</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/fertilizers/urea" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/fertilizers/urea" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/fertilizers/urea" />
+  </url>
+  <url>
+    <loc>https://www.sveeint.com/products/fertilizers/npk</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.sveeint.com/products/fertilizers/npk" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sveeint.com/products/fertilizers/npk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sveeint.com/products/fertilizers/npk" />
+  </url>
 </urlset>

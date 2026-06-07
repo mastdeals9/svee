@@ -101,8 +101,56 @@ export default function ProductDetail() {
     });
     document.head.appendChild(bcScript);
 
-    return () => { cleanup('ld-product-breadcrumb'); };
-  }, [product, category, language, categorySlug, productId]);
+    cleanup('ld-product-detail');
+    const productUrl = `https://www.sveeint.com/products/${categorySlug}/${productId}`;
+    const productImageAbs = productImage && !productImage.isFallback
+      ? `https://www.sveeint.com${productImage.src1200}`
+      : `https://www.sveeint.com${productImage?.src ?? '/favicon.png'}`;
+    const productScript = document.createElement('script');
+    productScript.type = 'application/ld+json';
+    productScript.id = 'ld-product-detail';
+    productScript.text = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: product.name[language],
+      description: product.description[language],
+      category: catName,
+      image: productImageAbs,
+      sku: product.id,
+      url: productUrl,
+      brand: { '@type': 'Brand', name: 'PT Svee International' },
+      manufacturer: {
+        '@type': 'Organization',
+        name: 'PT Svee International',
+        url: 'https://www.sveeint.com',
+      },
+      offers: {
+        '@type': 'Offer',
+        url: productUrl,
+        availability: 'https://schema.org/InStock',
+        priceCurrency: 'IDR',
+        price: '0',
+        priceValidUntil: '2027-12-31',
+        businessFunction: 'http://purl.org/goodrelations/v1#Sell',
+        seller: {
+          '@type': 'Organization',
+          name: 'PT Svee International',
+          url: 'https://www.sveeint.com',
+        },
+        eligibleQuantity: {
+          '@type': 'QuantitativeValue',
+          unitCode: 'TNE',
+          value: 20,
+        },
+      },
+    });
+    document.head.appendChild(productScript);
+
+    return () => {
+      cleanup('ld-product-breadcrumb');
+      cleanup('ld-product-detail');
+    };
+  }, [product, category, language, categorySlug, productId, productImage]);
 
   if (!categorySlug || !productId) return null;
 

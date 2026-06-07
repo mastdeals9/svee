@@ -4,7 +4,8 @@ import { ArrowRight, Award, Package, Truck, Clock, ShieldCheck, FileText, Circle
 import { services as allServices } from '@/data/services';
 import { heroImages, sectionBackgrounds, contentImages, imageAlt, responsiveSet } from '@/data/media';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useJsonLd } from '@/components/seo/JsonLd';
 
 const WHATSAPP_NUMBER = '6281510551111';
 
@@ -66,6 +67,98 @@ export default function Home() {
     : 'Halo PT Svee International, saya ingin meminta penawaran produk.';
 
   const { ref: statsRef, inView: statsInView } = useInView(0.3);
+
+  const homeFaqs = useMemo(() => {
+    const en = [
+      {
+        q: 'What products does PT Svee International source for Indonesian buyers?',
+        a: 'PT Svee International helps Indonesian feed mills, food processors and commodity importers source agro commodities including soybean meal, rice DDGS, rapeseed meal, yellow maize, corn grits, rice grits, groundnut kernels, sesame seeds, pulses, Indian spices, liquid glucose and fertilizers from India and other reliable origin markets.',
+      },
+      {
+        q: 'Where does PT Svee International source agro commodities from?',
+        a: 'Our primary sourcing origin is India, with associate contacts in Mumbai, Pune, Chennai and Delhi. We also coordinate sourcing from Myanmar, Vietnam, Australia, Argentina, Brazil and Canada depending on product availability and buyer requirement. Origin is confirmed case by case.',
+      },
+      {
+        q: 'How do I request a quotation or check product availability?',
+        a: 'The fastest way is to send a WhatsApp message to +62-815-1055-1111 with your required product, quantity, destination port and any specification requirements. PT Svee International will check current availability with our sourcing network and respond with an indicative price update, usually on the same business day.',
+      },
+      {
+        q: 'What are the typical minimum order quantities (MOQ)?',
+        a: 'We primarily work with full container load (FCL) and bulk shipment quantities. For containerised cargo, the minimum order is typically one 20-foot or 40-foot container (approximately 20–25 MT depending on product and packing). Larger bulk vessel quantities are also coordinated. Exact MOQ depends on the supplier and origin.',
+      },
+      {
+        q: 'What shipment documents does PT Svee International coordinate?',
+        a: 'We coordinate the standard export documents including Commercial Invoice, Packing List, Bill of Lading, Certificate of Origin, Phytosanitary Certificate, Fumigation Certificate and Certificate of Analysis (COA). Final import clearance in Indonesia depends on product classification, HS code, importer status and applicable Indonesian regulations (BPOM, quarantine, etc.).',
+      },
+      {
+        q: 'Is PT Svee International a registered Indonesian company?',
+        a: 'Yes. PT Svee International (also known as Svee Komoditi) is registered in Indonesia and based in Jakarta Utara. We have been active in agro commodity sourcing since 2001 and serve Indonesian feed mills, food processors, snack manufacturers, commodity importers and trading houses.',
+      },
+    ];
+    const id = [
+      {
+        q: 'Produk apa yang disourcingkan PT Svee International untuk pembeli Indonesia?',
+        a: 'PT Svee International membantu pabrik pakan, pengolah makanan dan importir komoditas di Indonesia sourcing komoditas agro termasuk soybean meal, rice DDGS, rapeseed meal, jagung kuning, corn grits, rice grits, kacang tanah, biji wijen, kacang-kacangan, rempah India, liquid glucose dan pupuk dari India dan pasar asal terpercaya lainnya.',
+      },
+      {
+        q: 'Dari mana PT Svee International mensourcing komoditas agro?',
+        a: 'Asal sourcing utama kami adalah India, dengan kontak afiliasi di Mumbai, Pune, Chennai dan Delhi. Kami juga mengkoordinasikan sourcing dari Myanmar, Vietnam, Australia, Argentina, Brasil dan Kanada tergantung ketersediaan produk dan kebutuhan pembeli. Asal dikonfirmasi per kasus.',
+      },
+      {
+        q: 'Bagaimana cara meminta penawaran atau memeriksa ketersediaan produk?',
+        a: 'Cara tercepat adalah mengirim pesan WhatsApp ke +62-815-1055-1111 dengan produk yang dibutuhkan, kuantitas, pelabuhan tujuan dan persyaratan spesifikasi. PT Svee International akan memeriksa ketersediaan saat ini dengan jaringan sourcing kami dan merespons dengan indikasi harga, biasanya pada hari bisnis yang sama.',
+      },
+      {
+        q: 'Berapa kuantitas pesanan minimum (MOQ) yang tipikal?',
+        a: 'Kami terutama bekerja dengan kuantitas full container load (FCL) dan curah. Untuk kargo kontainer, pesanan minimum tipikal adalah satu kontainer 20 atau 40 kaki (sekitar 20–25 MT tergantung produk dan kemasan). Kuantitas vessel curah yang lebih besar juga dapat dikoordinasikan. MOQ pasti tergantung pemasok dan asal.',
+      },
+      {
+        q: 'Dokumen pengiriman apa saja yang dikoordinasikan PT Svee International?',
+        a: 'Kami mengkoordinasikan dokumen ekspor standar termasuk Commercial Invoice, Packing List, Bill of Lading, Certificate of Origin, Phytosanitary Certificate, Fumigation Certificate dan Certificate of Analysis (COA). Izin impor akhir di Indonesia tergantung pada klasifikasi produk, HS code, status importir dan peraturan Indonesia yang berlaku (BPOM, karantina, dll).',
+      },
+      {
+        q: 'Apakah PT Svee International perusahaan terdaftar di Indonesia?',
+        a: 'Ya. PT Svee International (juga dikenal sebagai Svee Komoditi) terdaftar di Indonesia dan berbasis di Jakarta Utara. Kami telah aktif dalam sourcing komoditas agro sejak 2001 dan melayani pabrik pakan, pengolah makanan, produsen snack, importir komoditas dan rumah dagang di Indonesia.',
+      },
+    ];
+    return language === 'en' ? en : id;
+  }, [language]);
+
+  const homeFaqJsonLd = useMemo(() => ({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: homeFaqs.map(faq => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: { '@type': 'Answer', text: faq.a },
+    })),
+  }), [homeFaqs]);
+
+  const homeBreadcrumbJsonLd = useMemo(() => ({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: language === 'en' ? 'Home' : 'Beranda', item: 'https://www.sveeint.com/' },
+    ],
+  }), [language]);
+
+  const homeWebsiteJsonLd = useMemo(() => ({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'PT Svee International',
+    alternateName: 'Svee Komoditi',
+    url: 'https://www.sveeint.com/',
+    inLanguage: language === 'en' ? 'en' : 'id',
+    publisher: {
+      '@type': 'Organization',
+      name: 'PT Svee International',
+      url: 'https://www.sveeint.com/',
+    },
+  }), [language]);
+
+  useJsonLd('ld-home-faq', homeFaqJsonLd);
+  useJsonLd('ld-home-breadcrumb', homeBreadcrumbJsonLd);
+  useJsonLd('ld-home-website', homeWebsiteJsonLd);
 
   const ticker = language === 'en'
     ? ['Soybean Meal / SBM · India', 'Rice DDGS · India', 'Rapeseed Meal · India', 'Yellow Maize · Origin checked', 'Corn Grits / Maize Grits · India', 'Rice Grits · India', 'Groundnut Kernels · India', 'Sesame Seeds · India', 'Red Chilli · India', 'Cumin Seeds · India', 'Liquid Glucose · India', 'Green Moong · India/Myanmar']
