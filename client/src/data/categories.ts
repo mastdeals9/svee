@@ -106,7 +106,7 @@ export const categories: ProductCategory[] = [
     name: { en: 'Fertilizers', id: 'Pupuk' },
     description: {
       en: 'DAP, urea and NPK fertilizers. Availability, specification and origin confirmed case by case. For importers and distributors in Indonesia.',
-      id: 'Pupuk DAP, urea dan NPK. Ketersediaan, spesifikasi dan asal dikonfirmasi per kasus. Untuk importir dan distributor di Indonesia.',
+      id: 'Pupuk DAP, urea dan NPK. Ketersediaan, spesifikasi dan asal dikonfirmasi untuk setiap permintaan. Untuk importir dan distributor di Indonesia.',
     },
     icon: 'fertilizer',
     productCount: 3,

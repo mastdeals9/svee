@@ -13,7 +13,7 @@ export const products: Product[] = [
     },
     specifications: {
       en: 'Protein: 46–48% typical (subject to supplier confirmation)\nMoisture: Max 12–13%\nFibre: Max 3.5–5%\nFFA / Urease: subject to confirmation\nPacking: Bulk / Jumbo bags / 50 kg PP bags\nOrigin: India, Argentina, Brazil — subject to availability\nNote: Exact specification, grade, origin and price confirmed case by case.',
-      id: 'Protein: 46–48% tipikal (tergantung konfirmasi pemasok)\nKadar Air: Maks 12–13%\nSerat: Maks 3,5–5%\nFFA / Urease: tergantung konfirmasi\nKemasan: Curah / Jumbo bag / Karung PP 50 kg\nAsal: India, Argentina, Brasil — tergantung ketersediaan\nCatatan: Spesifikasi, grade, asal dan harga dikonfirmasi per kasus.',
+      id: 'Protein: 46–48% tipikal (tergantung konfirmasi pemasok)\nKadar Air: Maks 12–13%\nSerat: Maks 3,5–5%\nFFA / Urease: tergantung konfirmasi\nKemasan: Curah / Jumbo bag / Karung PP 50 kg\nAsal: India, Argentina, Brasil — tergantung ketersediaan\nCatatan: Spesifikasi, grade, asal dan harga dikonfirmasi untuk setiap permintaan.',
     },
     benefits: {
       en: 'High protein content for livestock and poultry feed\nWidely used by feed mills across Indonesia\nAvailable in 46% and 48% protein grades\nDocument support: COA, phytosanitary, fumigation, BL, certificate of origin',
@@ -35,7 +35,7 @@ export const products: Product[] = [
     },
     specifications: {
       en: 'Protein: 34–38% typical (subject to confirmation)\nMoisture: Max 12%\nFibre: 10–13% typical\nGlucosinolates: subject to grade and confirmation\nPacking: Bulk / Jumbo bags / 50 kg bags\nOrigin: India, Canada, Australia — subject to availability\nNote: Specification, origin, packing and price confirmed case by case.',
-      id: 'Protein: 34–38% tipikal (tergantung konfirmasi)\nKadar Air: Maks 12%\nSerat: 10–13% tipikal\nGlucosinolate: tergantung grade dan konfirmasi\nKemasan: Curah / Jumbo bag / Karung 50 kg\nAsal: India, Kanada, Australia — tergantung ketersediaan\nCatatan: Spesifikasi, asal, kemasan dan harga dikonfirmasi per kasus.',
+      id: 'Protein: 34–38% tipikal (tergantung konfirmasi)\nKadar Air: Maks 12%\nSerat: 10–13% tipikal\nGlucosinolate: tergantung grade dan konfirmasi\nKemasan: Curah / Jumbo bag / Karung 50 kg\nAsal: India, Kanada, Australia — tergantung ketersediaan\nCatatan: Spesifikasi, asal, kemasan dan harga dikonfirmasi untuk setiap permintaan.',
     },
     applications: {
       en: 'Poultry feed formulations | Swine feed | Cattle and ruminant feed | Feed mill protein source',
@@ -53,7 +53,7 @@ export const products: Product[] = [
     },
     specifications: {
       en: 'Protein: 14–18% typical (subject to confirmation)\nMoisture: Max 12%\nFibre: subject to grade and confirmation\nPacking: Bulk / 50 kg bags / Jumbo bags\nOrigin: India — subject to availability\nNote: Specification, packing and price confirmed case by case.',
-      id: 'Protein: 14–18% tipikal (tergantung konfirmasi)\nKadar Air: Maks 12%\nSerat: tergantung grade dan konfirmasi\nKemasan: Curah / Karung 50 kg / Jumbo bag\nAsal: India — tergantung ketersediaan\nCatatan: Spesifikasi, kemasan dan harga dikonfirmasi per kasus.',
+      id: 'Protein: 14–18% tipikal (tergantung konfirmasi)\nKadar Air: Maks 12%\nSerat: tergantung grade dan konfirmasi\nKemasan: Curah / Karung 50 kg / Jumbo bag\nAsal: India — tergantung ketersediaan\nCatatan: Spesifikasi, kemasan dan harga dikonfirmasi untuk setiap permintaan.',
     },
     applications: {
       en: 'Poultry and livestock feed | Aquaculture feed ingredient | Feed mill ingredient | Partial protein/energy source in feed formulations',
@@ -71,7 +71,7 @@ export const products: Product[] = [
     },
     specifications: {
       en: 'Moisture: Max 14%\nAdmixture / Foreign Matter: Max 2%\nBroken: Max 3%\nAflatoxin: subject to confirmation\nPacking: Bulk / 50 kg woven bags\nOrigin: India, Myanmar, Brazil — subject to availability\nNote: Specification, origin and price confirmed case by case.',
-      id: 'Kadar Air: Maks 14%\nCampuran / Benda Asing: Maks 2%\nPecah: Maks 3%\nAflatoksin: tergantung konfirmasi\nKemasan: Curah / Karung anyaman 50 kg\nAsal: India, Myanmar, Brasil — tergantung ketersediaan\nCatatan: Spesifikasi, asal dan harga dikonfirmasi per kasus.',
+      id: 'Kadar Air: Maks 14%\nCampuran / Benda Asing: Maks 2%\nPecah: Maks 3%\nAflatoksin: tergantung konfirmasi\nKemasan: Curah / Karung anyaman 50 kg\nAsal: India, Myanmar, Brasil — tergantung ketersediaan\nCatatan: Spesifikasi, asal dan harga dikonfirmasi untuk setiap permintaan.',
     },
     applications: {
       en: 'Poultry feed | Swine feed | Aquaculture feed | Cattle and ruminant feed | Feed mill energy source',

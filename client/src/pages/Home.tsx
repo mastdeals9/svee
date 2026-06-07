@@ -97,28 +97,28 @@ export default function Home() {
     ];
     const id = [
       {
-        q: 'Produk apa yang disourcingkan PT Svee International untuk pembeli Indonesia?',
-        a: 'PT Svee International membantu pabrik pakan, pengolah makanan dan importir komoditas di Indonesia sourcing komoditas agro termasuk soybean meal, rice DDGS, rapeseed meal, jagung kuning, corn grits, rice grits, kacang tanah, biji wijen, kacang-kacangan, rempah India, liquid glucose dan pupuk dari India dan pasar asal terpercaya lainnya.',
+        q: 'Produk apa saja yang disediakan PT Svee International untuk pembeli Indonesia?',
+        a: 'PT Svee International membantu pabrik pakan, pengolah makanan, dan importir komoditas di Indonesia mengadakan komoditas agro termasuk soybean meal, rice DDGS, rapeseed meal, jagung kuning, corn grits, rice grits, kacang tanah, biji wijen, kacang-kacangan, rempah-rempah India, liquid glucose, dan pupuk dari India serta pasar asal terpercaya lainnya.',
       },
       {
-        q: 'Dari mana PT Svee International mensourcing komoditas agro?',
-        a: 'Asal sourcing utama kami adalah India, dengan kontak afiliasi di Mumbai, Pune, Chennai dan Delhi. Kami juga mengkoordinasikan sourcing dari Myanmar, Vietnam, Australia, Argentina, Brasil dan Kanada tergantung ketersediaan produk dan kebutuhan pembeli. Asal dikonfirmasi per kasus.',
+        q: 'Dari negara mana PT Svee International mengadakan komoditas agro?',
+        a: 'Negara asal utama kami adalah India, dengan kontak afiliasi di Mumbai, Pune, Chennai, dan Delhi. Kami juga mengoordinasikan pengadaan dari Myanmar, Vietnam, Australia, Argentina, Brasil, dan Kanada tergantung ketersediaan produk dan kebutuhan pembeli. Negara asal dikonfirmasi untuk setiap permintaan.',
       },
       {
         q: 'Bagaimana cara meminta penawaran atau memeriksa ketersediaan produk?',
-        a: 'Cara tercepat adalah mengirim pesan WhatsApp ke +62-815-1055-1111 dengan produk yang dibutuhkan, kuantitas, pelabuhan tujuan dan persyaratan spesifikasi. PT Svee International akan memeriksa ketersediaan saat ini dengan jaringan sourcing kami dan merespons dengan indikasi harga, biasanya pada hari bisnis yang sama.',
+        a: 'Cara tercepat adalah mengirim pesan WhatsApp ke +62-815-1055-1111 dengan produk yang dibutuhkan, kuantitas, pelabuhan tujuan, serta persyaratan spesifikasi. PT Svee International akan memeriksa ketersediaan terkini melalui jaringan pengadaan kami dan merespons dengan indikasi harga, biasanya pada hari kerja yang sama.',
       },
       {
         q: 'Berapa kuantitas pesanan minimum (MOQ) yang tipikal?',
-        a: 'Kami terutama bekerja dengan kuantitas full container load (FCL) dan curah. Untuk kargo kontainer, pesanan minimum tipikal adalah satu kontainer 20 atau 40 kaki (sekitar 20–25 MT tergantung produk dan kemasan). Kuantitas vessel curah yang lebih besar juga dapat dikoordinasikan. MOQ pasti tergantung pemasok dan asal.',
+        a: 'Kami terutama bekerja dengan kuantitas full container load (FCL) dan curah. Untuk kargo kontainer, pesanan minimum tipikal adalah satu kontainer 20 atau 40 kaki (sekitar 20–25 MT tergantung produk dan kemasan). Kuantitas vessel curah yang lebih besar juga dapat dikoordinasikan. MOQ pasti tergantung pada pemasok dan negara asal.',
       },
       {
         q: 'Dokumen pengiriman apa saja yang dikoordinasikan PT Svee International?',
-        a: 'Kami mengkoordinasikan dokumen ekspor standar termasuk Commercial Invoice, Packing List, Bill of Lading, Certificate of Origin, Phytosanitary Certificate, Fumigation Certificate dan Certificate of Analysis (COA). Izin impor akhir di Indonesia tergantung pada klasifikasi produk, HS code, status importir dan peraturan Indonesia yang berlaku (BPOM, karantina, dll).',
+        a: 'Kami mengoordinasikan dokumen ekspor standar termasuk Commercial Invoice, Packing List, Bill of Lading, Certificate of Origin, Phytosanitary Certificate, Fumigation Certificate, dan Certificate of Analysis (COA). Izin impor akhir di Indonesia tergantung pada klasifikasi produk, HS code, status importir, dan peraturan Indonesia yang berlaku (BPOM, karantina, dan lain-lain).',
       },
       {
-        q: 'Apakah PT Svee International perusahaan terdaftar di Indonesia?',
-        a: 'Ya. PT Svee International (juga dikenal sebagai Svee Komoditi) terdaftar di Indonesia dan berbasis di Jakarta Utara. Kami telah aktif dalam sourcing komoditas agro sejak 2001 dan melayani pabrik pakan, pengolah makanan, produsen snack, importir komoditas dan rumah dagang di Indonesia.',
+        q: 'Apakah PT Svee International merupakan perusahaan yang terdaftar di Indonesia?',
+        a: 'Ya. PT Svee International (juga dikenal sebagai Svee Komoditi) terdaftar di Indonesia dan berkedudukan di Jakarta Utara. Kami telah aktif dalam pengadaan komoditas agro sejak tahun 2001 dan melayani pabrik pakan, pengolah makanan, produsen makanan ringan, importir komoditas, dan rumah dagang di Indonesia.',
       },
     ];
     return language === 'en' ? en : id;
@@ -162,7 +162,7 @@ export default function Home() {
 
   const ticker = language === 'en'
     ? ['Soybean Meal / SBM · India', 'Rice DDGS · India', 'Rapeseed Meal · India', 'Yellow Maize · Origin checked', 'Corn Grits / Maize Grits · India', 'Rice Grits · India', 'Groundnut Kernels · India', 'Sesame Seeds · India', 'Red Chilli · India', 'Cumin Seeds · India', 'Liquid Glucose · India', 'Green Moong · India/Myanmar']
-    : ['Soybean Meal / SBM · India', 'Rice DDGS · India', 'Rapeseed Meal · India', 'Jagung Kuning · Asal dicek', 'Corn Grits / Maize Grits · India', 'Rice Grits · India', 'Kacang Tanah · India', 'Biji Wijen · India', 'Cabai Merah · India', 'Biji Jintan · India', 'Liquid Glucose · India', 'Kacang Hijau · India/Myanmar'];
+    : ['Soybean Meal / SBM · India', 'Rice DDGS · India', 'Rapeseed Meal · India', 'Jagung Kuning · Negara asal dicek', 'Corn Grits / Maize Grits · India', 'Rice Grits · India', 'Kacang Tanah · India', 'Biji Wijen · India', 'Cabai Merah · India', 'Biji Jintan · India', 'Liquid Glucose · India', 'Kacang Hijau · India/Myanmar'];
 
   const productCategories = [
     {
@@ -212,12 +212,12 @@ export default function Home() {
     { icon: FileText, title: 'Spec Coordination', desc: 'We help match your specification with available supply and origins.', color: 'bg-teal-50 text-teal-700' },
     { icon: Users, title: 'B2B Only', desc: 'We exclusively serve feed mills, food processors and commodity importers.', color: 'bg-rose-50 text-rose-700' },
   ] : [
-    { icon: Award, title: '24+ Tahun Pengalaman', desc: 'Berdiri tahun 2001 dan aktif melayani pembeli Indonesia sejak saat itu.', color: 'bg-amber-50 text-amber-700' },
-    { icon: Globe2, title: 'Fokus Sourcing India', desc: 'Jaringan sourcing kuat di seluruh India — Mumbai, Pune, Chennai, Delhi.', color: 'bg-blue-50 text-blue-700' },
-    { icon: ShieldCheck, title: 'Dukungan Dokumen', desc: 'COA, fitosanitasi, fumigasi, BL, sertifikat asal dan lainnya.', color: 'bg-green-50 text-green-700' },
-    { icon: Clock, title: 'Respon Hari yang Sama', desc: 'Kami merespon cepat melalui WhatsApp — tanpa formulir rumit atau waktu tunggu.', color: 'bg-orange-50 text-orange-700' },
-    { icon: FileText, title: 'Koordinasi Spesifikasi', desc: 'Kami membantu mencocokkan spesifikasi Anda dengan pasokan dan asal yang tersedia.', color: 'bg-teal-50 text-teal-700' },
-    { icon: Users, title: 'Khusus B2B', desc: 'Kami melayani eksklusif pabrik pakan, pengolah makanan dan importir komoditas.', color: 'bg-rose-50 text-rose-700' },
+    { icon: Award, title: '24+ Tahun Pengalaman', desc: 'Didirikan pada tahun 2001 dan aktif melayani pembeli Indonesia sejak saat itu.', color: 'bg-amber-50 text-amber-700' },
+    { icon: Globe2, title: 'Fokus Pengadaan dari India', desc: 'Jaringan pengadaan yang kuat di seluruh India — Mumbai, Pune, Chennai, Delhi.', color: 'bg-blue-50 text-blue-700' },
+    { icon: ShieldCheck, title: 'Dukungan Dokumen', desc: 'COA, fitosanitasi, fumigasi, BL, sertifikat asal, dan lainnya.', color: 'bg-green-50 text-green-700' },
+    { icon: Clock, title: 'Respons Hari yang Sama', desc: 'Kami merespons cepat melalui WhatsApp — tanpa formulir rumit atau waktu tunggu.', color: 'bg-orange-50 text-orange-700' },
+    { icon: FileText, title: 'Koordinasi Spesifikasi', desc: 'Kami membantu mencocokkan spesifikasi Anda dengan pasokan dan negara asal yang tersedia.', color: 'bg-teal-50 text-teal-700' },
+    { icon: Users, title: 'Khusus B2B', desc: 'Kami melayani secara eksklusif pabrik pakan, pengolah makanan, dan importir komoditas.', color: 'bg-rose-50 text-rose-700' },
   ];
 
   const serviceIconMap: Record<string, any> = {
@@ -258,7 +258,7 @@ export default function Home() {
               <p className="text-sm md:text-base text-white/80 max-w-md">
                 {language === 'en'
                   ? 'Agro commodity sourcing from India to Indonesia since 2001.'
-                  : 'Sourcing komoditas agro dari India ke Indonesia sejak 2001.'}
+                  : 'Pengadaan komoditas agro dari India ke Indonesia sejak 2001.'}
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
                 <Link href="/products">
@@ -317,8 +317,8 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-[#ede8e0]">
             <StatBlock target={24} suffix="+" label={language === 'en' ? 'Years Active' : 'Tahun Aktif'} sublabel={language === 'en' ? 'Since 2001' : 'Sejak 2001'} started={statsInView} />
             <StatBlock target={10} label={language === 'en' ? 'Product Categories' : 'Kategori Produk'} sublabel={language === 'en' ? 'Agro & feed commodities' : 'Komoditas agro & pakan'} started={statsInView} />
-            <StatBlock target={50} suffix="+" label={language === 'en' ? 'Products Sourced' : 'Produk Disourcingkan'} sublabel={language === 'en' ? 'India & other origins' : 'India & asal lainnya'} started={statsInView} />
-            <StatBlock target={1} suffix=" Day" label={language === 'en' ? 'Response Time' : 'Waktu Respons'} sublabel={language === 'en' ? 'Same day reply' : 'Dijawab hari ini'} started={statsInView} />
+            <StatBlock target={50} suffix="+" label={language === 'en' ? 'Products Sourced' : 'Produk Disediakan'} sublabel={language === 'en' ? 'India & other origins' : 'India & negara asal lainnya'} started={statsInView} />
+            <StatBlock target={1} suffix=" Day" label={language === 'en' ? 'Response Time' : 'Waktu Respons'} sublabel={language === 'en' ? 'Same day reply' : 'Dibalas hari yang sama'} started={statsInView} />
           </div>
         </div>
       </section>
@@ -330,12 +330,12 @@ export default function Home() {
             <div>
               <p className="eyebrow mb-3">{language === 'en' ? 'Product Categories' : 'Kategori Produk'}</p>
               <h2 className="text-3xl md:text-4xl font-display text-[#1A4A9E]" data-testid="heading-categories">
-                {language === 'en' ? 'What We Source' : 'Apa yang Kami Sourcingkan'}
+                {language === 'en' ? 'What We Source' : 'Produk yang Kami Sediakan'}
               </h2>
               <p className="text-[#6b7280] text-sm mt-2 max-w-md">
                 {language === 'en'
                   ? 'Ten categories for Indonesian feed mills, food processors and importers'
-                  : 'Sepuluh kategori untuk pabrik pakan, pengolah makanan dan importir Indonesia'}
+                  : 'Sepuluh kategori untuk pabrik pakan, pengolah makanan, dan importir Indonesia'}
               </p>
             </div>
             <Link href="/products">
@@ -396,12 +396,12 @@ export default function Home() {
           <div className="text-center mb-8">
             <p className="eyebrow mb-3">{language === 'en' ? 'Why Choose Us' : 'Mengapa Memilih Kami'}</p>
             <h2 className="text-3xl md:text-4xl font-display text-[#1A4A9E] mb-3">
-              {language === 'en' ? 'Practical Sourcing Support You Can Rely On' : 'Dukungan Sourcing Praktis yang Bisa Anda Andalkan'}
+              {language === 'en' ? 'Practical Sourcing Support You Can Rely On' : 'Dukungan Pengadaan Praktis yang Bisa Anda Andalkan'}
             </h2>
             <p className="text-[#6b7280] text-base max-w-xl mx-auto">
               {language === 'en'
                 ? 'We focus on being useful — not just promising. Here is what we actually do.'
-                : 'Kami fokus untuk berguna — tidak hanya berjanji. Inilah yang sebenarnya kami lakukan.'}
+                : 'Kami berfokus untuk benar-benar berguna — bukan sekadar berjanji. Inilah yang kami kerjakan.'}
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -433,12 +433,12 @@ export default function Home() {
             </div>
             <div className="space-y-3">
               <h2 className="text-2xl md:text-3xl font-display text-[#1A4A9E]">
-                {language === 'en' ? 'Sourcing Bridge — India to Indonesia' : 'Jembatan Sourcing — India ke Indonesia'}
+                {language === 'en' ? 'Sourcing Bridge — India to Indonesia' : 'Jembatan Pengadaan — India ke Indonesia'}
               </h2>
               <p className="text-[#4a5568] text-sm leading-relaxed max-w-xl">
                 {language === 'en'
                   ? 'Based in Jakarta since 2001. We help feed mills, food processors and commodity importers source from India with full spec coordination and document follow-up.'
-                  : 'Berbasis di Jakarta sejak 2001. Kami membantu pabrik pakan, pengolah makanan dan importir komoditas sourcing dari India dengan koordinasi spesifikasi dan tindak lanjut dokumen.'}
+                  : 'Berkedudukan di Jakarta sejak tahun 2001. Kami membantu pabrik pakan, pengolah makanan, dan importir komoditas mengadakan barang dari India dengan koordinasi spesifikasi yang lengkap dan tindak lanjut dokumen.'}
               </p>
               <Link href="/about">
                 <button className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A4A9E] hover:text-[#E85E00] transition-colors">
@@ -456,14 +456,14 @@ export default function Home() {
       <section className="py-12 md:py-16 bg-[#f9f6f1] border-t border-[#ede8e0]">
         <div className="site-container">
           <div className="text-center mb-8">
-            <p className="eyebrow mb-3">{language === 'en' ? 'Origin Markets' : 'Pasar Asal'}</p>
+            <p className="eyebrow mb-3">{language === 'en' ? 'Origin Markets' : 'Negara Asal'}</p>
             <h2 className="text-3xl md:text-4xl font-display text-[#1A4A9E]">
-              {language === 'en' ? 'Sourcing From Reliable Origin Markets' : 'Sourcing dari Pasar Asal Terpercaya'}
+              {language === 'en' ? 'Sourcing From Reliable Origin Markets' : 'Pengadaan dari Negara Asal Terpercaya'}
             </h2>
             <p className="text-[#6b7280] text-sm mt-2 max-w-md mx-auto">
               {language === 'en'
                 ? 'We support Indonesian buyers primarily from India, plus other origins checked case by case'
-                : 'Kami mendukung pembeli Indonesia terutama dari India, serta asal lain yang dicek per kasus'}
+                : 'Kami mendukung pembeli Indonesia terutama dari India, ditambah negara asal lain yang dicek berdasarkan permintaan'}
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -475,8 +475,8 @@ export default function Home() {
             ] : [
               { code: 'IN', country: 'India', products: 'SBM · Maize Grits · Rempah · Biji Minyak · Kacang · Liquid Glucose', color: 'from-orange-400 to-orange-600', main: true },
               { code: 'ID', country: 'Indonesia', products: 'Minyak Sawit · Komoditas Lokal', color: 'from-red-400 to-red-600', main: false },
-              { code: 'AS', country: 'Asal Asia Lainnya', products: 'Myanmar · Vietnam · Dicek sesuai kebutuhan', color: 'from-emerald-400 to-emerald-600', main: false },
-              { code: 'GL', country: 'Asal Global', products: 'Australia · Black Sea · Per kasus', color: 'from-sky-400 to-sky-600', main: false },
+              { code: 'AS', country: 'Negara Asal Asia Lainnya', products: 'Myanmar · Vietnam · Dicek sesuai kebutuhan', color: 'from-emerald-400 to-emerald-600', main: false },
+              { code: 'GL', country: 'Negara Asal Global', products: 'Australia · Black Sea · Berdasarkan permintaan', color: 'from-sky-400 to-sky-600', main: false },
             ]).map((o, i) => (
               <div key={i}
                 className={`bg-white rounded-2xl border p-6 transition-shadow hover:shadow-md ${o.main ? 'border-[#E85E00] shadow-sm' : 'border-[#ede8e0]'}`}
@@ -506,7 +506,7 @@ export default function Home() {
             <p className="text-[#6b7280] text-sm mt-2 max-w-md mx-auto" data-testid="text-services-subtitle">
               {language === 'en'
                 ? 'From first product enquiry to shipment arrival — practical sourcing support at each step'
-                : 'Dari pertanyaan produk pertama hingga pengiriman tiba — dukungan sourcing praktis di setiap tahap'}
+                : 'Dari pertanyaan produk pertama hingga pengiriman tiba — dukungan pengadaan yang praktis di setiap tahap'}
             </p>
           </div>
 
@@ -558,13 +558,13 @@ export default function Home() {
           <h2 className="text-2xl md:text-3xl font-display text-white mb-5">
             {language === 'en'
               ? 'Ready to Source?'
-              : 'Siap untuk Sourcing?'}
+              : 'Siap Memulai Pengadaan?'}
           </h2>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href={waUrl(heroWaMsg)} target="_blank" rel="noopener noreferrer">
               <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#E85E00] hover:bg-[#CC5200] text-white text-sm font-semibold rounded-xl transition-all shadow-lg hover:-translate-y-0.5">
                 <WhatsAppIcon className="h-5 w-5" />
-                {language === 'en' ? 'WhatsApp Enquiry' : 'Pertanyaan WhatsApp'}
+                {language === 'en' ? 'WhatsApp Enquiry' : 'Pertanyaan via WhatsApp'}
               </button>
             </a>
             <Link href="/products">

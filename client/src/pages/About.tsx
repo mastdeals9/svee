@@ -17,7 +17,7 @@ export default function About() {
   const { language, t } = useI18n();
   const waMsg = language === 'en'
     ? 'Hello PT Svee International, I would like to enquire about your sourcing services.'
-    : 'Halo PT Svee International, saya ingin menanyakan layanan sourcing Anda.';
+    : 'Halo PT Svee International, saya ingin menanyakan layanan pengadaan Anda.';
   const waUrl = getWhatsAppUrl(language, waMsg);
 
   const timeline = language === 'en' ? [
@@ -27,11 +27,11 @@ export default function About() {
     { year: '2018', event: 'Added animal feed ingredients: soybean meal, rapeseed meal, rice DDGS. Reached 40+ active products.' },
     { year: '2024', event: 'Focused on Indonesian buyer needs. Serving feed mills, food processors and commodity importers across Indonesia.' },
   ] : [
-    { year: '2001', event: 'Didirikan di Jakarta Utara. Mulai dengan rempah dan kacang-kacangan yang bersumber dari India.' },
-    { year: '2005', event: 'Ekspansi ke biji-bijian dan biji minyak. Membangun kontak sourcing di Myanmar dan India.' },
-    { year: '2010', event: 'Menambah pupuk. Mengembangkan jaringan kantor afiliasi di India — Mumbai, Pune, Chennai, Delhi.' },
-    { year: '2018', event: 'Menambah bahan baku pakan: soybean meal, rapeseed meal, rice DDGS. Mencapai 40+ produk aktif.' },
-    { year: '2024', event: 'Fokus pada kebutuhan pembeli Indonesia. Melayani pabrik pakan, pengolah makanan dan importir komoditas di seluruh Indonesia.' },
+    { year: '2001', event: 'Didirikan di Jakarta Utara. Memulai dengan rempah-rempah dan kacang-kacangan yang bersumber dari India.' },
+    { year: '2005', event: 'Berekspansi ke biji-bijian dan biji minyak. Membangun jaringan kontak pengadaan di Myanmar dan India.' },
+    { year: '2010', event: 'Menambah lini pupuk. Mengembangkan jaringan kantor afiliasi di India — Mumbai, Pune, Chennai, Delhi.' },
+    { year: '2018', event: 'Menambah bahan baku pakan: soybean meal, rapeseed meal, rice DDGS. Mencapai lebih dari 40 produk aktif.' },
+    { year: '2024', event: 'Berfokus pada kebutuhan pembeli Indonesia. Melayani pabrik pakan, pengolah makanan, dan importir komoditas di seluruh Indonesia.' },
   ];
 
   const ourRole = language === 'en' ? [
@@ -40,15 +40,15 @@ export default function About() {
     { icon: Truck, title: 'Shipment Follow-up', desc: 'We follow shipment documentation and communicate between buyer and supplier throughout the process.', color: 'bg-green-50 text-green-700' },
     { icon: ShieldCheck, title: 'Document Support', desc: 'We assist with commercial invoice, BL, COA, phytosanitary, fumigation certificate and other trade documents.', color: 'bg-rose-50 text-rose-700' },
   ] : [
-    { icon: Globe2, title: 'Pemeriksaan Ketersediaan', desc: 'Kami memeriksa ketersediaan pemasok dan mengkonfirmasi opsi produk dari India dan pasar asal lainnya.', color: 'bg-blue-50 text-blue-700' },
-    { icon: FileText, title: 'Koordinasi Spesifikasi', desc: 'Kami mengkoordinasikan spesifikasi produk antara kebutuhan pembeli dan apa yang dapat disediakan pemasok.', color: 'bg-amber-50 text-amber-700' },
-    { icon: Truck, title: 'Tindak Lanjut Pengiriman', desc: 'Kami menindaklanjuti dokumentasi pengiriman dan berkomunikasi antara pembeli dan pemasok sepanjang proses.', color: 'bg-green-50 text-green-700' },
-    { icon: ShieldCheck, title: 'Dukungan Dokumen', desc: 'Kami membantu dengan invoice komersial, BL, COA, fitosanitasi, sertifikat fumigasi dan dokumen perdagangan lainnya.', color: 'bg-rose-50 text-rose-700' },
+    { icon: Globe2, title: 'Pemeriksaan Ketersediaan', desc: 'Kami memeriksa ketersediaan pemasok dan mengonfirmasi opsi produk dari India serta negara asal lainnya.', color: 'bg-blue-50 text-blue-700' },
+    { icon: FileText, title: 'Koordinasi Spesifikasi', desc: 'Kami mengoordinasikan spesifikasi produk antara kebutuhan pembeli dan apa yang dapat disediakan pemasok.', color: 'bg-amber-50 text-amber-700' },
+    { icon: Truck, title: 'Tindak Lanjut Pengiriman', desc: 'Kami menindaklanjuti dokumentasi pengiriman dan menjadi penghubung komunikasi antara pembeli dan pemasok sepanjang proses berlangsung.', color: 'bg-green-50 text-green-700' },
+    { icon: ShieldCheck, title: 'Dukungan Dokumen', desc: 'Kami membantu pengurusan invoice komersial, BL, COA, fitosanitasi, sertifikat fumigasi, dan dokumen perdagangan lainnya.', color: 'bg-rose-50 text-rose-700' },
   ];
 
   const buyerTypes = language === 'en'
     ? ['Feed Mills', 'Animal Feed Manufacturers', 'Food Processors', 'Snack Manufacturers', 'Commodity Importers', 'Wholesalers', 'Trading Houses', 'Industrial Buyers']
-    : ['Pabrik Pakan', 'Produsen Pakan Ternak', 'Pengolah Makanan', 'Produsen Snack', 'Importir Komoditas', 'Pedagang Grosir', 'Rumah Dagang', 'Pembeli Industri'];
+    : ['Pabrik Pakan', 'Produsen Pakan Ternak', 'Pengolah Makanan', 'Produsen Makanan Ringan', 'Importir Komoditas', 'Pedagang Grosir', 'Rumah Dagang', 'Pembeli Industri'];
 
   return (
     <div className="w-full overflow-x-hidden">
@@ -66,7 +66,7 @@ export default function About() {
               data-testid="badge-since-2001">
               <Award className="h-3.5 w-3.5 text-[#E85E00]" />
               <span className="text-xs font-semibold text-white/90">
-                {language === 'en' ? 'Est. 2001 · Jakarta, Indonesia' : 'Berdiri 2001 · Jakarta, Indonesia'}
+                {language === 'en' ? 'Est. 2001 · Jakarta, Indonesia' : 'Didirikan 2001 · Jakarta, Indonesia'}
               </span>
             </div>
             <h1 className="text-4xl sm:text-5xl font-display leading-[1.1] text-white mb-5"
@@ -80,7 +80,7 @@ export default function About() {
               <a href={waUrl} target="_blank" rel="noopener noreferrer">
                 <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#2E7D55] hover:bg-[#246444] text-white text-sm font-semibold rounded-xl transition-all">
                   <WhatsAppIcon />
-                  {language === 'en' ? 'WhatsApp Enquiry' : 'Pertanyaan WhatsApp'}
+                  {language === 'en' ? 'WhatsApp Enquiry' : 'Pertanyaan via WhatsApp'}
                 </button>
               </a>
               <Link href="/products">
@@ -164,7 +164,7 @@ export default function About() {
               <p className="text-white/60 text-sm leading-relaxed max-w-xl">
                 {language === 'en'
                   ? 'We mainly work with Indonesian companies that need practical sourcing support for agro commodities and feed raw materials. Many buyers need more than just a supplier name — they need correct product information, realistic market communication, document follow-up and shipment coordination.'
-                  : 'Kami terutama bekerja dengan perusahaan Indonesia yang membutuhkan dukungan sourcing praktis untuk komoditas agro dan bahan baku pakan. Banyak pembeli membutuhkan lebih dari sekadar nama pemasok — mereka membutuhkan informasi produk yang tepat, komunikasi pasar yang realistis, tindak lanjut dokumen dan koordinasi pengiriman.'}
+                  : 'Kami terutama bekerja dengan perusahaan Indonesia yang membutuhkan dukungan pengadaan yang praktis untuk komoditas agro dan bahan baku pakan. Banyak pembeli membutuhkan lebih dari sekadar nama pemasok — mereka membutuhkan informasi produk yang akurat, komunikasi pasar yang realistis, tindak lanjut dokumen, dan koordinasi pengiriman.'}
               </p>
               <div className="grid grid-cols-2 gap-2.5 pt-2">
                 {buyerTypes.map((b, i) => (
@@ -231,14 +231,14 @@ export default function About() {
                 <p className="text-[#6b7280] text-sm leading-relaxed">
                   {language === 'en'
                     ? 'Product availability, specification, packing, origin, price and shipment terms are confirmed case by case. Import requirements can vary by HS code, product type, buyer status, destination port and current Indonesian regulations. PT Svee International supports coordination and document follow-up but does not guarantee clearance outcome.'
-                    : 'Ketersediaan produk, spesifikasi, kemasan, asal, harga, dan syarat pengiriman dikonfirmasi per kasus. Persyaratan impor dapat bervariasi berdasarkan kode HS, jenis produk, status pembeli, pelabuhan tujuan, dan peraturan Indonesia yang berlaku. PT Svee International mendukung koordinasi dan tindak lanjut dokumen tetapi tidak menjamin hasil clearance.'}
+                    : 'Ketersediaan produk, spesifikasi, kemasan, negara asal, harga, dan syarat pengiriman dikonfirmasi untuk setiap permintaan. Persyaratan impor dapat berbeda-beda berdasarkan kode HS, jenis produk, status pembeli, pelabuhan tujuan, dan peraturan Indonesia yang berlaku saat itu. PT Svee International memberikan dukungan koordinasi dan tindak lanjut dokumen, namun tidak menjamin hasil akhir kepabeanan.'}
                 </p>
               </div>
             </div>
           </div>
           <div>
             <h3 className="text-2xl font-display text-[#1A4A9E] mb-3">
-              {language === 'en' ? 'Ready to Discuss Your Sourcing Requirement?' : 'Siap Mendiskusikan Kebutuhan Sourcing Anda?'}
+              {language === 'en' ? 'Ready to Discuss Your Sourcing Requirement?' : 'Siap Mendiskusikan Kebutuhan Pengadaan Anda?'}
             </h3>
             <p className="text-[#6b7280] text-sm mb-6">
               {language === 'en'
@@ -248,7 +248,7 @@ export default function About() {
             <a href={waUrl} target="_blank" rel="noopener noreferrer">
               <button className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#2E7D55] hover:bg-[#246444] text-white text-sm font-semibold rounded-xl transition-all shadow-sm">
                 <WhatsAppIcon />
-                {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan WhatsApp'}
+                {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan via WhatsApp'}
               </button>
             </a>
           </div>

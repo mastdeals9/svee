@@ -163,7 +163,7 @@ export default function ProductLanding() {
                 <a href={waUrl} target="_blank" rel="noopener noreferrer" data-testid="button-wa-landing-top">
                   <Button size="lg" className="gap-2 bg-[#2E7D55] text-white border-[#2E7D55] shadow-sm w-full sm:w-auto">
                     <MessageCircle className="h-4 w-4" />
-                    {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan WhatsApp'}
+                    {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan via WhatsApp'}
                   </Button>
                 </a>
                 <Link href="/contact">
@@ -176,7 +176,7 @@ export default function ProductLanding() {
               <p className="text-xs text-muted-foreground leading-relaxed pt-4 border-t border-border">
                 {language === 'en'
                   ? 'Product availability, specification, packing, origin, price and shipment terms are confirmed case by case. Final import clearance depends on product classification, documents, importer status and applicable Indonesian regulations.'
-                  : 'Ketersediaan produk, spesifikasi, kemasan, asal, harga dan syarat pengiriman dikonfirmasi per kasus. Izin impor akhir tergantung pada klasifikasi produk, dokumen, status importir dan peraturan Indonesia yang berlaku.'}
+                  : 'Ketersediaan produk, spesifikasi, kemasan, negara asal, harga, dan syarat pengiriman dikonfirmasi untuk setiap permintaan. Izin impor akhir tergantung pada klasifikasi produk, dokumen, status importir, dan peraturan Indonesia yang berlaku.'}
               </p>
             </div>
 
@@ -195,7 +195,7 @@ export default function ProductLanding() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4 right-4">
                 <span className="inline-block text-xs bg-white/15 backdrop-blur-sm text-white border border-white/25 px-3 py-1.5 rounded-sm font-medium">
-                  {language === 'en' ? 'Origin: India & selected markets' : 'Asal: India & pasar terpilih'}
+                  {language === 'en' ? 'Origin: India & selected markets' : 'Negara Asal: India & pasar terpilih'}
                 </span>
               </div>
             </div>
@@ -227,7 +227,7 @@ export default function ProductLanding() {
               <p className="text-xs text-muted-foreground mt-3 leading-relaxed">
                 {language === 'en'
                   ? 'All specifications subject to supplier confirmation per shipment. Exact grade, origin and packing confirmed on enquiry.'
-                  : 'Semua spesifikasi tergantung konfirmasi pemasok per pengiriman. Grade, asal dan kemasan yang tepat dikonfirmasi saat enquiry.'}
+                  : 'Semua spesifikasi tergantung pada konfirmasi pemasok untuk setiap pengiriman. Grade, negara asal, dan kemasan yang pasti dikonfirmasi pada saat permintaan.'}
               </p>
             </div>
 
@@ -253,7 +253,7 @@ export default function ProductLanding() {
                 <p className="text-xs text-muted-foreground leading-relaxed">
                   {language === 'en'
                     ? 'We are an Indonesia-based sourcing broker — not the seller. We check availability, coordinate specifications, follow shipment documentation and communicate between you and the supplier throughout the process.'
-                    : 'Kami adalah broker sourcing berbasis Indonesia — bukan penjual. Kami memeriksa ketersediaan, mengkoordinasikan spesifikasi, mengikuti dokumentasi pengiriman dan berkomunikasi antara Anda dan pemasok sepanjang proses.'}
+                    : 'Kami adalah broker pengadaan yang berbasis di Indonesia — bukan penjual langsung. Kami memeriksa ketersediaan, mengoordinasikan spesifikasi, menindaklanjuti dokumentasi pengiriman, dan menjadi penghubung komunikasi antara Anda dan pemasok sepanjang proses berlangsung.'}
                 </p>
               </div>
             </div>
@@ -283,7 +283,7 @@ export default function ProductLanding() {
             <p className="text-sm text-muted-foreground">
               {language === 'en'
                 ? 'Have a specific requirement? Contact us via WhatsApp and we will check availability and pricing.'
-                : 'Ada kebutuhan spesifik? Hubungi kami via WhatsApp dan kami akan memeriksa ketersediaan dan harga.'}
+                : 'Ada kebutuhan spesifik? Hubungi kami via WhatsApp dan kami akan memeriksa ketersediaan serta harga.'}
             </p>
             <a href={waUrl} target="_blank" rel="noopener noreferrer" data-testid="button-wa-landing-bottom">
                   <Button size="lg" className="gap-2 bg-[#2E7D55] text-white border-[#2E7D55] shadow-sm">

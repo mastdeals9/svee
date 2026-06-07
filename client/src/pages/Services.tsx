@@ -31,7 +31,7 @@ export default function Services() {
 
   const waMsg = language === 'en'
     ? 'Hello PT Svee International, I would like to enquire about your sourcing services.'
-    : 'Halo PT Svee International, saya ingin menanyakan layanan sourcing Anda.';
+    : 'Halo PT Svee International, saya ingin menanyakan layanan pengadaan Anda.';
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
 
   const processSteps = language === 'en' ? [
@@ -40,10 +40,10 @@ export default function Services() {
     { num: '03', title: 'Specification confirmation', desc: 'We coordinate final spec, packing, origin and shipment terms between buyer and supplier.' },
     { num: '04', title: 'Document follow-up', desc: 'We follow shipping documentation, BL, COA, phytosanitary, fumigation and other required documents.' },
   ] : [
-    { num: '01', title: 'Kirim kebutuhan Anda', desc: 'Beritahu kami produk, kuantitas, dan tujuan. WhatsApp adalah cara tercepat menghubungi kami.' },
-    { num: '02', title: 'Kami periksa ketersediaan', desc: 'Kami konfirmasi opsi asal, spesifikasi tipikal dan harga indikatif dari jaringan pemasok kami.' },
-    { num: '03', title: 'Konfirmasi spesifikasi', desc: 'Kami koordinasikan spesifikasi akhir, kemasan, asal, dan syarat pengiriman antara pembeli dan pemasok.' },
-    { num: '04', title: 'Tindak lanjut dokumen', desc: 'Kami ikuti dokumentasi pengiriman, BL, COA, fitosanitasi, fumigasi, dan dokumen yang diperlukan lainnya.' },
+    { num: '01', title: 'Kirim kebutuhan Anda', desc: 'Beritahu kami produk, kuantitas, dan tujuan. WhatsApp adalah cara tercepat untuk menghubungi kami.' },
+    { num: '02', title: 'Kami periksa ketersediaan', desc: 'Kami mengonfirmasi opsi negara asal, spesifikasi tipikal, dan harga indikatif dari jaringan pemasok kami.' },
+    { num: '03', title: 'Konfirmasi spesifikasi', desc: 'Kami mengoordinasikan spesifikasi akhir, kemasan, negara asal, dan syarat pengiriman antara pembeli dan pemasok.' },
+    { num: '04', title: 'Tindak lanjut dokumen', desc: 'Kami menindaklanjuti dokumentasi pengiriman, BL, COA, fitosanitasi, fumigasi, dan dokumen lain yang diperlukan.' },
   ];
 
   const docTypes = language === 'en'
@@ -64,7 +64,7 @@ export default function Services() {
             <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 mb-6">
               <Globe2 className="h-3.5 w-3.5 text-[#E85E00]" />
               <span className="text-xs font-semibold text-white/90">
-                {language === 'en' ? 'Sourcing Support Services' : 'Layanan Dukungan Sourcing'}
+                {language === 'en' ? 'Sourcing Support Services' : 'Layanan Dukungan Pengadaan'}
               </span>
             </div>
             <h1 className="text-4xl sm:text-5xl font-display leading-[1.1] text-white mb-5"
@@ -78,7 +78,7 @@ export default function Services() {
             <a href={waUrl} target="_blank" rel="noopener noreferrer">
               <button className="inline-flex items-center gap-2 px-6 py-3 bg-[#2E7D55] hover:bg-[#246444] text-white text-sm font-semibold rounded-xl transition-all">
                 <WhatsAppIcon />
-                {language === 'en' ? 'Send Enquiry on WhatsApp' : 'Kirim Pertanyaan di WhatsApp'}
+                {language === 'en' ? 'Send Enquiry on WhatsApp' : 'Kirim Pertanyaan via WhatsApp'}
               </button>
             </a>
           </div>
@@ -171,12 +171,12 @@ export default function Services() {
               {language === 'en' ? 'Our Process' : 'Proses Kami'}
             </p>
             <h2 className="text-3xl md:text-4xl font-display text-white">
-              {language === 'en' ? 'How a Typical Enquiry Works' : 'Bagaimana Pertanyaan Tipikal Berlangsung'}
+              {language === 'en' ? 'How a Typical Enquiry Works' : 'Bagaimana Alur Sebuah Permintaan'}
             </h2>
             <p className="text-white/50 text-sm mt-3 max-w-md mx-auto">
               {language === 'en'
                 ? 'Every enquiry is different — but this is the general flow for most product requests.'
-                : 'Setiap pertanyaan berbeda — tapi ini alur umum untuk sebagian besar permintaan produk.'}
+                : 'Setiap permintaan berbeda — tetapi inilah alur umum untuk sebagian besar permintaan produk.'}
             </p>
           </div>
 
@@ -211,7 +211,7 @@ export default function Services() {
               <p className="text-[#6b7280] text-sm leading-relaxed">
                 {language === 'en'
                   ? 'We help coordinate the standard trade documents required for import into Indonesia. Documents applicable vary by product, origin, HS code and importer type.'
-                  : 'Kami membantu mengkoordinasikan dokumen perdagangan standar yang diperlukan untuk impor ke Indonesia. Dokumen yang berlaku bervariasi berdasarkan produk, asal, kode HS, dan jenis importir.'}
+                  : 'Kami membantu mengoordinasikan dokumen perdagangan standar yang diperlukan untuk impor ke Indonesia. Dokumen yang berlaku berbeda-beda tergantung produk, negara asal, kode HS, dan jenis importir.'}
               </p>
               <div className="grid grid-cols-1 gap-2.5 pt-1">
                 {docTypes.map((doc, i) => (
@@ -225,7 +225,7 @@ export default function Services() {
                 <p className="text-[#6b7280] text-xs leading-relaxed">
                   {language === 'en'
                     ? 'Specific document requirements depend on product type, HS code, buyer status and current Indonesian import regulations. We confirm document requirements case by case.'
-                    : 'Persyaratan dokumen spesifik tergantung pada jenis produk, kode HS, status pembeli, dan peraturan impor Indonesia yang berlaku. Kami konfirmasi persyaratan dokumen per kasus.'}
+                    : 'Persyaratan dokumen spesifik tergantung pada jenis produk, kode HS, status pembeli, dan peraturan impor Indonesia yang berlaku. Kami mengonfirmasi persyaratan dokumen untuk setiap permintaan.'}
                 </p>
               </div>
             </div>
@@ -245,7 +245,7 @@ export default function Services() {
                 <p className="text-[#6b7280] text-xs leading-relaxed">
                   {language === 'en'
                     ? 'Payment and shipment terms are discussed and confirmed case by case, based on buyer and supplier agreement.'
-                    : 'Syarat pembayaran dan pengiriman didiskusikan dan dikonfirmasi per kasus, berdasarkan kesepakatan pembeli dan pemasok.'}
+                    : 'Syarat pembayaran dan pengiriman didiskusikan serta dikonfirmasi untuk setiap permintaan, berdasarkan kesepakatan antara pembeli dan pemasok.'}
                 </p>
               </div>
             </div>
@@ -268,7 +268,7 @@ export default function Services() {
             <a href={waUrl} target="_blank" rel="noopener noreferrer">
               <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#2E7D55] hover:bg-[#246444] text-white text-sm font-semibold rounded-xl transition-all shadow-sm">
                 <WhatsAppIcon />
-                {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan WhatsApp'}
+                {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan via WhatsApp'}
               </button>
             </a>
             <Link href="/products">
@@ -281,7 +281,7 @@ export default function Services() {
           <p className="text-[#6b7280] text-xs">
             {language === 'en'
               ? 'Product availability, specification, price and shipment terms are confirmed case by case.'
-              : 'Ketersediaan produk, spesifikasi, harga, dan syarat pengiriman dikonfirmasi per kasus.'}
+              : 'Ketersediaan produk, spesifikasi, harga, dan syarat pengiriman dikonfirmasi untuk setiap permintaan.'}
           </p>
         </div>
       </section>

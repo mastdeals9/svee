@@ -16,13 +16,13 @@ export default function Contact() {
 
   const waMessage = language === 'en'
     ? 'Hello PT Svee International, I would like to enquire about your agro commodities. Please send availability and pricing information.'
-    : 'Halo PT Svee International, saya ingin menanyakan komoditas agro Anda. Mohon informasi ketersediaan dan harga.';
+    : 'Halo PT Svee International, saya ingin menanyakan komoditas agro Anda. Mohon kirimkan informasi ketersediaan dan harga.';
   const waUrl = getWhatsAppUrl(language, waMessage);
 
   const associateOffices = [
-    { city: 'Mumbai', country: 'India', code: 'IN', gradient: 'from-orange-400 to-orange-600', role: language === 'en' ? 'Spices, Feed Ingredients, Pulses' : 'Rempah, Bahan Pakan, Kacang-kacangan' },
+    { city: 'Mumbai', country: 'India', code: 'IN', gradient: 'from-orange-400 to-orange-600', role: language === 'en' ? 'Spices, Feed Ingredients, Pulses' : 'Rempah-rempah, Bahan Pakan, Kacang-kacangan' },
     { city: 'Pune', country: 'India', code: 'IN', gradient: 'from-orange-400 to-orange-600', role: language === 'en' ? 'Grains, Oilseeds, Feed Ingredients' : 'Biji-bijian, Biji Minyak, Bahan Pakan' },
-    { city: 'Chennai', country: 'India', code: 'IN', gradient: 'from-orange-400 to-orange-600', role: language === 'en' ? 'Rice Products, Spices, Oilseeds' : 'Produk Beras, Rempah, Biji Minyak' },
+    { city: 'Chennai', country: 'India', code: 'IN', gradient: 'from-orange-400 to-orange-600', role: language === 'en' ? 'Rice Products, Spices, Oilseeds' : 'Produk Beras, Rempah-rempah, Biji Minyak' },
     { city: 'Delhi', country: 'India', code: 'IN', gradient: 'from-orange-400 to-orange-600', role: language === 'en' ? 'Grains, Pulses, Liquid Glucose' : 'Biji-bijian, Kacang-kacangan, Liquid Glucose' },
     { city: 'Ho Chi Minh', country: 'Vietnam', code: 'VN', gradient: 'from-yellow-500 to-yellow-700', role: language === 'en' ? 'Black Pepper, Rice' : 'Lada Hitam, Beras' },
     { city: 'Yangon', country: 'Myanmar', code: 'MM', gradient: 'from-green-500 to-green-700', role: language === 'en' ? 'Yellow Maize, Green Moong' : 'Jagung Kuning, Kacang Hijau' },
@@ -38,14 +38,14 @@ export default function Contact() {
     { label: 'Red Chilli / Spices', msg: 'Hello PT Svee International, I would like to enquire about Red Chilli and other Indian spices. Please send availability and pricing.' },
     { label: 'Liquid Glucose', msg: 'Hello PT Svee International, I would like to enquire about Liquid Glucose from India. Please send availability, specification and pricing.' },
   ] : [
-    { label: 'Soybean Meal / SBM', msg: 'Halo PT Svee International, saya ingin menanyakan Soybean Meal / SBM. Mohon informasi ketersediaan, spesifikasi, dan harga.' },
-    { label: 'Rice DDGS', msg: 'Halo PT Svee International, saya ingin menanyakan Rice DDGS. Mohon informasi ketersediaan, spesifikasi, dan harga.' },
-    { label: 'Maize Grits / Corn Grits', msg: 'Halo PT Svee International, saya ingin menanyakan Maize Grits / Corn Grits. Mohon informasi ketersediaan, spesifikasi, dan harga.' },
-    { label: 'Rice Grits', msg: 'Halo PT Svee International, saya ingin menanyakan Rice Grits. Mohon informasi ketersediaan, spesifikasi, dan harga.' },
-    { label: 'Jagung Kuning / Corn', msg: 'Halo PT Svee International, saya ingin menanyakan Jagung Kuning / Corn. Mohon informasi ketersediaan, spesifikasi, dan harga.' },
-    { label: 'Kacang Tanah HPS', msg: 'Halo PT Svee International, saya ingin menanyakan Kacang Tanah HPS dari India. Mohon informasi ketersediaan, spesifikasi, dan harga.' },
-    { label: 'Cabai Merah / Rempah', msg: 'Halo PT Svee International, saya ingin menanyakan Cabai Merah dan rempah India lainnya. Mohon informasi ketersediaan dan harga.' },
-    { label: 'Liquid Glucose', msg: 'Halo PT Svee International, saya ingin menanyakan Liquid Glucose dari India. Mohon informasi ketersediaan, spesifikasi, dan harga.' },
+    { label: 'Soybean Meal / SBM', msg: 'Halo PT Svee International, saya ingin menanyakan Soybean Meal / SBM. Mohon kirimkan informasi ketersediaan, spesifikasi, dan harga.' },
+    { label: 'Rice DDGS', msg: 'Halo PT Svee International, saya ingin menanyakan Rice DDGS. Mohon kirimkan informasi ketersediaan, spesifikasi, dan harga.' },
+    { label: 'Maize Grits / Corn Grits', msg: 'Halo PT Svee International, saya ingin menanyakan Maize Grits / Corn Grits. Mohon kirimkan informasi ketersediaan, spesifikasi, dan harga.' },
+    { label: 'Rice Grits', msg: 'Halo PT Svee International, saya ingin menanyakan Rice Grits. Mohon kirimkan informasi ketersediaan, spesifikasi, dan harga.' },
+    { label: 'Jagung Kuning / Corn', msg: 'Halo PT Svee International, saya ingin menanyakan Jagung Kuning / Corn. Mohon kirimkan informasi ketersediaan, spesifikasi, dan harga.' },
+    { label: 'Kacang Tanah HPS', msg: 'Halo PT Svee International, saya ingin menanyakan Kacang Tanah HPS dari India. Mohon kirimkan informasi ketersediaan, spesifikasi, dan harga.' },
+    { label: 'Cabai Merah / Rempah-rempah', msg: 'Halo PT Svee International, saya ingin menanyakan Cabai Merah dan rempah India lainnya. Mohon kirimkan informasi ketersediaan dan harga.' },
+    { label: 'Liquid Glucose', msg: 'Halo PT Svee International, saya ingin menanyakan Liquid Glucose dari India. Mohon kirimkan informasi ketersediaan, spesifikasi, dan harga.' },
   ];
 
   const whyWa = language === 'en' ? [
@@ -54,10 +54,10 @@ export default function Contact() {
     { icon: Languages, label: 'English or Bahasa', desc: 'We reply in either language' },
     { icon: Timer, label: 'No contact forms', desc: 'Straight to a real person, no delays' },
   ] : [
-    { icon: Zap, label: 'Balas hari yang sama', desc: 'Biasanya dalam 1–2 jam di jam kerja' },
-    { icon: FileText, label: 'Bagikan spesifikasi mudah', desc: 'COA, spesifikasi, daftar harga — semua via chat' },
-    { icon: Languages, label: 'Bahasa atau Inggris', desc: 'Kami membalas dalam kedua bahasa' },
-    { icon: Timer, label: 'Tanpa form kontak', desc: 'Langsung ke orang nyata, tanpa penundaan' },
+    { icon: Zap, label: 'Dibalas hari yang sama', desc: 'Biasanya dalam 1–2 jam pada jam kerja' },
+    { icon: FileText, label: 'Berbagi spesifikasi dengan mudah', desc: 'COA, lembar spesifikasi, daftar harga — semua via chat' },
+    { icon: Languages, label: 'Bahasa Indonesia atau Inggris', desc: 'Kami membalas dalam kedua bahasa' },
+    { icon: Timer, label: 'Tanpa formulir kontak', desc: 'Langsung ke orang sungguhan, tanpa penundaan' },
   ];
 
   return (
@@ -85,13 +85,13 @@ export default function Contact() {
           <a href={waUrl} target="_blank" rel="noopener noreferrer" data-testid="button-whatsapp-hero">
             <button className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#2E7D55] hover:bg-[#246444] text-white text-sm font-semibold rounded-xl transition-all shadow-[0_4px_20px_rgba(46,125,85,0.3)]">
               <WhatsAppIcon size="md" />
-              {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan WhatsApp'}
+              {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan via WhatsApp'}
             </button>
           </a>
           <div className="flex flex-wrap gap-4 justify-center pt-5">
             {(language === 'en'
               ? ['Same-day reply', 'English & Bahasa', 'Real person — no bots']
-              : ['Dijawab hari ini', 'Bahasa & Inggris', 'Orang nyata — bukan bot']).map(p => (
+              : ['Dibalas hari yang sama', 'Bahasa & Inggris', 'Orang sungguhan — bukan bot']).map(p => (
               <span key={p} className="flex items-center gap-1.5 text-sm text-white/60">
                 <CheckCircle2 className="h-3.5 w-3.5 text-[#2E7D55] flex-shrink-0" />
                 {p}
@@ -229,7 +229,7 @@ export default function Contact() {
                   <p className="text-xs text-[#6b7280] leading-relaxed">
                     {language === 'en'
                       ? 'Product availability, specification, packing, origin, price and shipment terms are confirmed case by case. Please include product name, quantity and destination in your enquiry for a faster response.'
-                      : 'Ketersediaan produk, spesifikasi, kemasan, asal, harga, dan syarat pengiriman dikonfirmasi per kasus. Sertakan nama produk, kuantitas, dan tujuan dalam pertanyaan Anda untuk respons yang lebih cepat.'}
+                      : 'Ketersediaan produk, spesifikasi, kemasan, negara asal, harga, dan syarat pengiriman dikonfirmasi untuk setiap permintaan. Mohon sertakan nama produk, kuantitas, dan tujuan dalam pertanyaan Anda untuk respons yang lebih cepat.'}
                   </p>
                 </div>
               </div>

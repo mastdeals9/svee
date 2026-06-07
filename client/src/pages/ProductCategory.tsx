@@ -32,7 +32,7 @@ export default function ProductCategory() {
 
   const pillItems = language === 'en'
     ? ['Availability checked per enquiry', 'Specification coordination', 'Document follow-up']
-    : ['Ketersediaan dicek per permintaan', 'Koordinasi spesifikasi', 'Tindak lanjut dokumen'];
+    : ['Ketersediaan dicek untuk setiap permintaan', 'Koordinasi spesifikasi', 'Tindak lanjut dokumen'];
 
   return (
     <div className="w-full overflow-x-hidden">
@@ -141,7 +141,7 @@ export default function ProductCategory() {
             <a href={waUrl} target="_blank" rel="noopener noreferrer">
               <button className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#2E7D55] hover:bg-[#246444] text-white text-sm font-semibold rounded-xl transition-all shadow-sm">
                 <WhatsAppIcon />
-                {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan WhatsApp'}
+                {language === 'en' ? 'Send WhatsApp Enquiry' : 'Kirim Pertanyaan via WhatsApp'}
               </button>
             </a>
             <Link href="/products">

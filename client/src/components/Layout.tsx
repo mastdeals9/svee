@@ -423,7 +423,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <p className="text-center text-white/30">
               {language === 'en'
                 ? 'Agro Commodity Import & Sourcing Support — Jakarta, Indonesia'
-                : 'Dukungan Impor & Sourcing Komoditas Agro — Jakarta, Indonesia'}
+                : 'Dukungan Impor & Pengadaan Komoditas Agro — Jakarta, Indonesia'}
             </p>
             <button onClick={toggleLanguage}
               className="flex items-center gap-1.5 text-white/35 hover:text-white/70 transition-colors"

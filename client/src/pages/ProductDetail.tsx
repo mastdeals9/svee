@@ -158,8 +158,8 @@ export default function ProductDetail() {
     ? `Hello PT Svee International, I would like to enquire about ${product?.name.en ?? productId}. Please advise availability, origin, packing and indicative price.`
     : `Halo PT Svee International, saya ingin bertanya tentang ${product?.name.id ?? productId}. Mohon informasikan ketersediaan, asal, kemasan dan indikasi harga.`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
-  const origin = specValue(specRows, language === 'en' ? 'Origin' : 'Asal') || (language === 'en' ? 'Confirmed per enquiry' : 'Dikonfirmasi per permintaan');
-  const packing = specValue(specRows, language === 'en' ? 'Packing' : 'Kemasan') || (language === 'en' ? 'Packing confirmed case by case' : 'Kemasan dikonfirmasi per kasus');
+  const origin = specValue(specRows, language === 'en' ? 'Origin' : 'Asal') || (language === 'en' ? 'Confirmed per enquiry' : 'Dikonfirmasi untuk setiap permintaan');
+  const packing = specValue(specRows, language === 'en' ? 'Packing' : 'Kemasan') || (language === 'en' ? 'Packing confirmed case by case' : 'Kemasan dikonfirmasi untuk setiap permintaan');
   const uses = product ? splitLines(product.applications?.[language] || product.benefits?.[language]) : [];
 
   return (
@@ -213,7 +213,7 @@ export default function ProductDetail() {
                       <a href={waUrl} target="_blank" rel="noopener noreferrer" data-testid="button-whatsapp-product">
                         <Button size="lg" className="gap-2 bg-[#2E7D55] text-white border-[#2E7D55] shadow-sm w-full sm:w-auto">
                           <MessageCircle className="h-4 w-4" />
-                          {language === 'en' ? 'WhatsApp Quote' : 'Harga WhatsApp'}
+                          {language === 'en' ? 'WhatsApp Quote' : 'Penawaran via WhatsApp'}
                         </Button>
                       </a>
                       <Link href="/contact">
@@ -225,7 +225,7 @@ export default function ProductDetail() {
                     <p className="text-sm text-muted-foreground leading-relaxed border-t border-border pt-4">
                       {language === 'en'
                   ? 'Availability, final specification, packing, origin, price and shipment terms are confirmed case by case before quotation.'
-                        : 'Ketersediaan, spesifikasi akhir, kemasan, asal, harga dan syarat pengiriman dikonfirmasi per kasus sebelum penawaran.'}
+                        : 'Ketersediaan, spesifikasi akhir, kemasan, negara asal, harga, dan syarat pengiriman dikonfirmasi untuk setiap permintaan sebelum penawaran dikeluarkan.'}
                     </p>
                   </div>
 
@@ -278,11 +278,11 @@ export default function ProductDetail() {
                 </div>
 
                 <div className="bg-white border border-border px-5 md:px-8">
-                  <InfoSection icon={Globe2} title={language === 'en' ? 'Sourcing & Origin' : 'Sourcing & Asal'}>
+                  <InfoSection icon={Globe2} title={language === 'en' ? 'Sourcing & Origin' : 'Pengadaan & Negara Asal'}>
                     <p className="text-muted-foreground leading-relaxed">
                       {language === 'en'
                         ? `Current origin/source note: ${origin}. PT Svee International checks available origin options against buyer specification, quantity and shipment timing.`
-                        : `Catatan asal/source saat ini: ${origin}. PT Svee International mengecek opsi asal berdasarkan spesifikasi, kuantitas dan waktu pengiriman pembeli.`}
+                        : `Catatan negara asal saat ini: ${origin}. PT Svee International memeriksa opsi negara asal berdasarkan spesifikasi, kuantitas, dan jadwal pengiriman pembeli.`}
                     </p>
                   </InfoSection>
 
@@ -290,7 +290,7 @@ export default function ProductDetail() {
                     <p className="text-muted-foreground leading-relaxed">
                       {language === 'en'
                         ? `Typical packing note: ${packing}. Shipment mode and minimum quantity are confirmed with supplier capability and buyer destination.`
-                        : `Catatan kemasan tipikal: ${packing}. Mode pengiriman dan kuantitas minimum dikonfirmasi berdasarkan kemampuan pemasok dan tujuan pembeli.`}
+                        : `Catatan kemasan tipikal: ${packing}. Mode pengiriman dan kuantitas minimum dikonfirmasi sesuai kemampuan pemasok dan tujuan pembeli.`}
                     </p>
                   </InfoSection>
 
@@ -298,7 +298,7 @@ export default function ProductDetail() {
                     <div className="grid sm:grid-cols-2 gap-3 text-sm text-muted-foreground">
                       {(language === 'en'
                         ? ['Commercial Invoice', 'Packing List', 'Bill of Lading', 'Certificate of Origin', 'COA / analysis certificate', 'Phytosanitary or fumigation certificate where applicable']
-                        : ['Invoice Komersial', 'Packing List', 'Bill of Lading', 'Certificate of Origin', 'COA / sertifikat analisis', 'Fitosanitasi atau fumigasi jika berlaku']).map(doc => (
+                        : ['Invoice Komersial', 'Packing List', 'Bill of Lading', 'Certificate of Origin', 'COA / sertifikat analisis', 'Sertifikat fitosanitasi atau fumigasi jika berlaku']).map(doc => (
                         <span key={doc} className="flex items-center gap-2">
                           <CheckCircle2 className="h-4 w-4 text-primary flex-shrink-0" />
                           {doc}
@@ -311,22 +311,22 @@ export default function ProductDetail() {
                     <div className="space-y-5">
                       <div>
                         <h3 className="font-semibold text-foreground">
-                          {language === 'en' ? 'What should I send for a quotation?' : 'Apa yang perlu dikirim untuk penawaran?'}
+                          {language === 'en' ? 'What should I send for a quotation?' : 'Informasi apa yang perlu dikirim untuk penawaran?'}
                         </h3>
                         <p className="text-muted-foreground leading-relaxed mt-1">
                           {language === 'en'
                             ? 'Please share product name, quantity, destination port/city, packing preference and any target specification.'
-                            : 'Kirim nama produk, kuantitas, pelabuhan/kota tujuan, preferensi kemasan dan target spesifikasi jika ada.'}
+                            : 'Mohon kirimkan nama produk, kuantitas, pelabuhan/kota tujuan, preferensi kemasan, dan target spesifikasi jika ada.'}
                         </p>
                       </div>
                       <div>
                         <h3 className="font-semibold text-foreground">
-                          {language === 'en' ? 'Are price and availability fixed?' : 'Apakah harga dan ketersediaan tetap?'}
+                          {language === 'en' ? 'Are price and availability fixed?' : 'Apakah harga dan ketersediaan bersifat tetap?'}
                         </h3>
                         <p className="text-muted-foreground leading-relaxed mt-1">
                           {language === 'en'
                             ? 'No. Availability, price, origin and shipment terms are checked case by case before any quotation.'
-                            : 'Tidak. Ketersediaan, harga, asal dan syarat pengiriman dicek per kasus sebelum penawaran.'}
+                            : 'Tidak. Ketersediaan, harga, negara asal, dan syarat pengiriman diperiksa untuk setiap permintaan sebelum penawaran diberikan.'}
                         </p>
                       </div>
                     </div>

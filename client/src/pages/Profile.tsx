@@ -18,9 +18,9 @@ export default function Profile() {
   const { language, t } = useI18n();
 
   const sourcingOffices = [
-    { city: 'Mumbai', country: 'India', code: 'IN', gradient: 'from-orange-500 to-orange-600', role: language === 'en' ? 'Spices, Feed Ingredients, Pulses, Fertilizer' : 'Rempah, Bahan Pakan, Kacang-kacangan, Pupuk' },
+    { city: 'Mumbai', country: 'India', code: 'IN', gradient: 'from-orange-500 to-orange-600', role: language === 'en' ? 'Spices, Feed Ingredients, Pulses, Fertilizer' : 'Rempah-rempah, Bahan Pakan, Kacang-kacangan, Pupuk' },
     { city: 'Pune', country: 'India', code: 'IN', gradient: 'from-orange-500 to-orange-600', role: language === 'en' ? 'Grains, Oilseeds, Feed Ingredients' : 'Biji-bijian, Biji Minyak, Bahan Pakan' },
-    { city: 'Chennai', country: 'India', code: 'IN', gradient: 'from-orange-500 to-orange-600', role: language === 'en' ? 'Rice Products, Spices, Oilseeds' : 'Produk Beras, Rempah, Biji Minyak' },
+    { city: 'Chennai', country: 'India', code: 'IN', gradient: 'from-orange-500 to-orange-600', role: language === 'en' ? 'Rice Products, Spices, Oilseeds' : 'Produk Beras, Rempah-rempah, Biji Minyak' },
     { city: 'Delhi', country: 'India', code: 'IN', gradient: 'from-orange-500 to-orange-600', role: language === 'en' ? 'Grains, Pulses, Liquid Glucose' : 'Biji-bijian, Kacang-kacangan, Liquid Glucose' },
     { city: 'Ho Chi Minh', country: 'Vietnam', code: 'VN', gradient: 'from-yellow-600 to-yellow-700', role: language === 'en' ? 'Black Pepper, Rice' : 'Lada Hitam, Beras' },
     { city: 'Yangon', country: 'Myanmar', code: 'MM', gradient: 'from-yellow-500 to-yellow-600', role: language === 'en' ? 'Yellow Maize, Green Moong' : 'Jagung Kuning, Kacang Hijau' },
@@ -35,8 +35,8 @@ export default function Profile() {
       ]
     : [
         { icon: Ship, label: 'Dokumentasi Pengiriman', desc: 'BL, sertifikat asal, fitosanitasi, COA, sertifikat fumigasi', color: 'bg-blue-50 text-blue-700' },
-        { icon: FileText, label: 'Syarat Perdagangan', desc: 'L/C, T/T, D/P, D/A — dikonfirmasi per kasus dengan pembeli dan pemasok', color: 'bg-amber-50 text-amber-700' },
-        { icon: Globe2, label: 'Koordinasi Pemasok', desc: 'FCL dan pengiriman bulk dari India, Myanmar, dan asal lainnya', color: 'bg-green-50 text-green-700' },
+        { icon: FileText, label: 'Syarat Perdagangan', desc: 'L/C, T/T, D/P, D/A — dikonfirmasi berdasarkan kesepakatan pembeli dan pemasok', color: 'bg-amber-50 text-amber-700' },
+        { icon: Globe2, label: 'Koordinasi Pemasok', desc: 'Pengiriman FCL dan curah dari India, Myanmar, serta negara asal lainnya', color: 'bg-green-50 text-green-700' },
         { icon: Package, label: 'Opsi Kemasan', desc: 'Karung PP 25/50 kg, HDPE, jumbo bag — sesuai permintaan pembeli', color: 'bg-rose-50 text-rose-700' },
       ];
 
@@ -49,7 +49,7 @@ export default function Profile() {
   const keyFacts = [
     { label: language === 'en' ? 'Registered' : 'Terdaftar', value: 'Jakarta Utara, Indonesia' },
     { label: language === 'en' ? 'Founded' : 'Didirikan', value: '2001' },
-    { label: language === 'en' ? 'Business Type' : 'Jenis Usaha', value: language === 'en' ? 'Import & Sourcing Support' : 'Dukungan Impor & Sourcing' },
+    { label: language === 'en' ? 'Business Type' : 'Jenis Usaha', value: language === 'en' ? 'Import & Sourcing Support' : 'Dukungan Impor & Pengadaan' },
     { label: language === 'en' ? 'Focus' : 'Fokus', value: language === 'en' ? 'Indonesian Buyers' : 'Pembeli Indonesia' },
   ];
 
