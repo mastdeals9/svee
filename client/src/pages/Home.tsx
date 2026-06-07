@@ -1,10 +1,10 @@
 import { useI18n } from '@/lib/i18n';
 import { Link } from 'wouter';
-import { ArrowRight, Award, Package, Truck, Clock, ShieldCheck, FileText, CircleCheck as CheckCircle2, Globe as Globe2, ChevronRight, Users, Star, Leaf, ChartBar as BarChart3, MapPin } from 'lucide-react';
+import { ArrowRight, Award, ShieldCheck, FileText, Globe as Globe2, ChevronRight } from 'lucide-react';
 import { services as allServices } from '@/data/services';
-import { heroImages, sectionBackgrounds, contentImages, imageAlt, responsiveSet } from '@/data/media';
+import { heroImages, contentImages, imageAlt, responsiveSet } from '@/data/media';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo } from 'react';
 import { useJsonLd } from '@/components/seo/JsonLd';
 
 const WHATSAPP_NUMBER = '6281510551111';
@@ -17,56 +17,12 @@ function WhatsAppIcon({ className = 'h-4 w-4' }: { className?: string }) {
   );
 }
 
-function useCountUp(target: number, duration = 1200, start = false) {
-  const [count, setCount] = useState(0);
-  useEffect(() => {
-    if (!start) return;
-    let startTime: number | null = null;
-    const step = (timestamp: number) => {
-      if (!startTime) startTime = timestamp;
-      const progress = Math.min((timestamp - startTime) / duration, 1);
-      setCount(Math.floor(progress * target));
-      if (progress < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }, [start, target, duration]);
-  return count;
-}
-
-function useInView(threshold = 0.3) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [inView, setInView] = useState(false);
-  useEffect(() => {
-    const obs = new IntersectionObserver(([e]) => { if (e.isIntersecting) setInView(true); }, { threshold });
-    if (ref.current) obs.observe(ref.current);
-    return () => obs.disconnect();
-  }, [threshold]);
-  return { ref, inView };
-}
-
-function StatBlock({ target, suffix = '', label, sublabel, started }: {
-  target: number; suffix?: string; label: string; sublabel: string; started: boolean;
-}) {
-  const count = useCountUp(target, 1000, started);
-  return (
-    <div className="text-center p-6 md:p-8">
-      <div className="text-4xl md:text-5xl font-bold text-[#1A4A9E] leading-none tabular-nums mb-2">
-        {count}{suffix}
-      </div>
-      <div className="text-sm font-semibold text-[#1A4A9E] mb-1">{label}</div>
-      <div className="text-xs text-[#6b7280]">{sublabel}</div>
-    </div>
-  );
-}
-
 export default function Home() {
   const { language } = useI18n();
   const waUrl = (msg: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
   const heroWaMsg = language === 'en'
     ? 'Hello PT Svee International, I would like to request a product quote.'
     : 'Halo PT Svee International, saya ingin meminta penawaran produk.';
-
-  const { ref: statsRef, inView: statsInView } = useInView(0.3);
 
   const homeFaqs = useMemo(() => {
     const en = [
@@ -160,10 +116,6 @@ export default function Home() {
   useJsonLd('ld-home-breadcrumb', homeBreadcrumbJsonLd);
   useJsonLd('ld-home-website', homeWebsiteJsonLd);
 
-  const ticker = language === 'en'
-    ? ['Soybean Meal / SBM · India', 'Rice DDGS · India', 'Rapeseed Meal · India', 'Yellow Maize · Origin checked', 'Corn Grits / Maize Grits · India', 'Rice Grits · India', 'Groundnut Kernels · India', 'Sesame Seeds · India', 'Red Chilli · India', 'Cumin Seeds · India', 'Liquid Glucose · India', 'Green Moong · India/Myanmar']
-    : ['Soybean Meal / SBM · India', 'Rice DDGS · India', 'Rapeseed Meal · India', 'Jagung Kuning · Negara asal dicek', 'Corn Grits / Maize Grits · India', 'Rice Grits · India', 'Kacang Tanah · India', 'Biji Wijen · India', 'Cabai Merah · India', 'Biji Jintan · India', 'Liquid Glucose · India', 'Kacang Hijau · India/Myanmar'];
-
   const productCategories = [
     {
       img: '/images/categories/animal-feed.jpg',
@@ -204,245 +156,246 @@ export default function Home() {
     },
   ];
 
-  const whyChooseUs = language === 'en' ? [
-    { icon: Award, title: '24+ Years Experience', desc: 'Established in 2001 and actively serving Indonesian buyers since.', color: 'bg-amber-50 text-amber-700' },
-    { icon: Globe2, title: 'India Sourcing Focus', desc: 'Strong sourcing network across India — Mumbai, Pune, Chennai, Delhi.', color: 'bg-blue-50 text-blue-700' },
-    { icon: ShieldCheck, title: 'Document Support', desc: 'COA, phytosanitary, fumigation, BL, certificate of origin and more.', color: 'bg-green-50 text-green-700' },
-    { icon: Clock, title: 'Same-Day Response', desc: 'We respond quickly via WhatsApp — no complicated forms or wait times.', color: 'bg-orange-50 text-orange-700' },
-    { icon: FileText, title: 'Spec Coordination', desc: 'We help match your specification with available supply and origins.', color: 'bg-teal-50 text-teal-700' },
-    { icon: Users, title: 'B2B Only', desc: 'We exclusively serve feed mills, food processors and commodity importers.', color: 'bg-rose-50 text-rose-700' },
-  ] : [
-    { icon: Award, title: '24+ Tahun Pengalaman', desc: 'Didirikan pada tahun 2001 dan aktif melayani pembeli Indonesia sejak saat itu.', color: 'bg-amber-50 text-amber-700' },
-    { icon: Globe2, title: 'Fokus Pengadaan dari India', desc: 'Jaringan pengadaan yang kuat di seluruh India — Mumbai, Pune, Chennai, Delhi.', color: 'bg-blue-50 text-blue-700' },
-    { icon: ShieldCheck, title: 'Dukungan Dokumen', desc: 'COA, fitosanitasi, fumigasi, BL, sertifikat asal, dan lainnya.', color: 'bg-green-50 text-green-700' },
-    { icon: Clock, title: 'Respons Hari yang Sama', desc: 'Kami merespons cepat melalui WhatsApp — tanpa formulir rumit atau waktu tunggu.', color: 'bg-orange-50 text-orange-700' },
-    { icon: FileText, title: 'Koordinasi Spesifikasi', desc: 'Kami membantu mencocokkan spesifikasi Anda dengan pasokan dan negara asal yang tersedia.', color: 'bg-teal-50 text-teal-700' },
-    { icon: Users, title: 'Khusus B2B', desc: 'Kami melayani secara eksklusif pabrik pakan, pengolah makanan, dan importir komoditas.', color: 'bg-rose-50 text-rose-700' },
+  const trustItems = [
+    {
+      icon: Award,
+      title: language === 'en' ? 'Since 2001' : 'Sejak 2001',
+      sub: language === 'en' ? 'Jakarta · 25 years' : 'Jakarta · 25 tahun',
+    },
+    {
+      icon: Globe2,
+      title: language === 'en' ? 'India ↔ Indonesia' : 'India ↔ Indonesia',
+      sub: language === 'en' ? 'Direct sourcing focus' : 'Fokus pengadaan langsung',
+    },
+    {
+      icon: FileText,
+      title: language === 'en' ? '10 Categories' : '10 Kategori',
+      sub: language === 'en' ? '50+ commodities sourced' : '50+ komoditas tersedia',
+    },
+    {
+      icon: ShieldCheck,
+      title: language === 'en' ? 'COA & Documentation' : 'COA & Dokumentasi',
+      sub: language === 'en' ? 'BL · Phyto · Fumigation · COO' : 'BL · Fitosanitasi · Fumigasi · COO',
+    },
   ];
-
-  const serviceIconMap: Record<string, any> = {
-    global: Globe2, shipping: Truck, finance: FileText,
-    documentation: FileText, quality: ShieldCheck, technical: CheckCircle2,
-    default: CheckCircle2,
-  };
 
   return (
     <div className="w-full overflow-x-hidden">
 
-      {/* ── HERO — cinematic full-bleed ── */}
-      <section className="relative h-[70vh] min-h-[480px] max-h-[640px] overflow-hidden">
-        {/* Full-bleed image */}
+      {/* ── 1 · HERO — cinematic full-bleed ── */}
+      <section className="relative h-[88vh] min-h-[640px] max-h-[820px] overflow-hidden">
         <ResponsiveImage
           src={heroImages.main}
           {...responsiveSet(heroImages.main)}
-          alt={imageAlt(heroImages.main, 'Agro commodity sourcing')}
+          alt={imageAlt(heroImages.main, 'Agro commodity sourcing from India to Indonesia')}
           loading="eager"
           // @ts-expect-error fetchpriority is a valid HTML attribute
           fetchpriority="high"
           className="absolute inset-0 w-full h-full object-cover"
         />
-        {/* Gradient overlays */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#1A4A9E]/95 via-[#1A4A9E]/50 to-[#1A4A9E]/20" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1A4A9E]/60 to-transparent" />
+        {/* Restrained gradient — image-forward */}
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0F2E63]/90 via-[#1A4A9E]/55 to-[#1A4A9E]/15" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0F2E63]/70 via-transparent to-transparent" />
 
-        {/* Content — positioned at bottom */}
         <div className="absolute inset-0 flex items-end">
-          <div className="site-container pb-10 md:pb-14 w-full z-10">
-            <div className="max-w-2xl animate-fade-in space-y-4">
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-display leading-[1.05] text-white drop-shadow-lg"
-                data-testid="heading-hero-title">
-                {language === 'en'
-                  ? 'Your Export Import Partner'
-                  : 'Mitra Ekspor Impor Anda'}
+          <div className="site-container pb-14 md:pb-20 w-full">
+            <div className="max-w-3xl animate-fade-in space-y-7">
+              <div className="inline-flex items-center gap-2.5 border border-white/30 rounded-full px-4 py-1.5 backdrop-blur-sm">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#E85E00]" />
+                <span className="text-[10px] md:text-xs font-semibold text-white/85 uppercase tracking-[0.18em]">
+                  {language === 'en'
+                    ? 'Est. 2001 · Jakarta, Indonesia'
+                    : 'Didirikan 2001 · Jakarta, Indonesia'}
+                </span>
+              </div>
+
+              <h1
+                className="font-display text-white leading-[1.02] tracking-tight text-[2.75rem] sm:text-6xl md:text-7xl lg:text-[5.5rem] drop-shadow-[0_4px_24px_rgba(0,0,0,0.4)]"
+                data-testid="heading-hero-title"
+              >
+                {language === 'en' ? (
+                  <>The Bridge for<br /><span className="italic font-normal">India–Indonesia</span><br />Commodity Trade.</>
+                ) : (
+                  <>Jembatan Perdagangan<br /><span className="italic font-normal">India–Indonesia</span><br />untuk Komoditas Agro.</>
+                )}
               </h1>
-              <p className="text-sm md:text-base text-white/80 max-w-md">
+
+              <p className="text-base md:text-lg text-white/85 max-w-xl leading-relaxed">
                 {language === 'en'
-                  ? 'Agro commodity sourcing from India to Indonesia since 2001.'
-                  : 'Pengadaan komoditas agro dari India ke Indonesia sejak 2001.'}
+                  ? 'A Jakarta-based commodity sourcing partner connecting Indonesian feed mills, food processors and importers with vetted suppliers across India.'
+                  : 'Mitra pengadaan komoditas berbasis Jakarta yang menghubungkan pabrik pakan, pengolah makanan, dan importir Indonesia dengan pemasok terpercaya di India.'}
               </p>
-              <div className="flex flex-wrap gap-3 pt-2">
-                <Link href="/products">
-                  <button className="inline-flex items-center gap-2 px-6 py-3 bg-[#E85E00] hover:bg-[#CC5200] text-white text-sm font-semibold rounded-xl transition-all shadow-lg hover:-translate-y-0.5 hover:shadow-xl"
-                    data-testid="button-animal-feed">
-                    {language === 'en' ? 'Explore Products' : 'Lihat Produk'}
+
+              <div className="flex flex-col sm:flex-row gap-3 pt-1">
+                <a href={waUrl(heroWaMsg)} target="_blank" rel="noopener noreferrer" data-testid="button-whatsapp-hero">
+                  <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#E85E00] hover:bg-[#CC5200] text-white text-base font-semibold rounded-xl transition-all shadow-[0_8px_32px_rgba(232,94,0,0.45)] hover:-translate-y-0.5">
+                    <WhatsAppIcon className="h-5 w-5" />
+                    {language === 'en' ? 'Request a Quote' : 'Minta Penawaran'}
                     <ArrowRight className="h-4 w-4" />
                   </button>
-                </Link>
-                <a href={waUrl(heroWaMsg)} target="_blank" rel="noopener noreferrer"
-                  data-testid="button-whatsapp-hero">
-                  <button className="inline-flex items-center gap-2 px-6 py-3 bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/30 text-white text-sm font-semibold rounded-xl transition-all hover:-translate-y-0.5">
-                    <WhatsAppIcon className="h-4 w-4" />
-                    {language === 'en' ? 'Get Quote' : 'Minta Penawaran'}
-                  </button>
                 </a>
+                <Link href="/products">
+                  <button
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/35 text-white text-base font-semibold rounded-xl transition-all hover:-translate-y-0.5"
+                    data-testid="button-animal-feed"
+                  >
+                    {language === 'en' ? 'Explore Products' : 'Lihat Produk'}
+                  </button>
+                </Link>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
 
-            {/* Floating stat bar — desktop */}
-            <div className="hidden md:flex items-center gap-6 mt-8 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-6 py-4 max-w-fit">
-              {[
-                { val: '24+', lbl: language === 'en' ? 'Years' : 'Tahun' },
-                { val: '50+', lbl: language === 'en' ? 'Products' : 'Produk' },
-                { val: '10', lbl: language === 'en' ? 'Categories' : 'Kategori' },
-                { val: 'B2B', lbl: language === 'en' ? 'Only' : 'Saja' },
-              ].map(({ val, lbl }, i) => (
-                <div key={i} className="flex items-center gap-3">
-                  {i > 0 && <div className="h-8 w-px bg-white/20" />}
-                  <div className="text-center">
-                    <div className="text-xl font-bold text-white leading-none">{val}</div>
-                    <div className="text-[10px] text-white/60 mt-0.5 uppercase tracking-wide">{lbl}</div>
+      {/* ── 2 · TRUST BAR ── */}
+      <section className="bg-white border-b border-[#ede8e0]">
+        <div className="site-container py-8 md:py-10">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-7">
+            {trustItems.map((item, i) => {
+              const Icon = item.icon;
+              return (
+                <div key={i} className="flex items-start gap-3.5">
+                  <div className="h-10 w-10 rounded-lg bg-[#1A4A9E]/8 text-[#1A4A9E] flex items-center justify-center flex-shrink-0">
+                    <Icon className="h-5 w-5" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="font-semibold text-[#1A4A9E] text-sm leading-tight mb-0.5">{item.title}</div>
+                    <div className="text-[#6b7280] text-xs leading-relaxed">{item.sub}</div>
                   </div>
                 </div>
-              ))}
-            </div>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* ── PRODUCT TICKER ── */}
-      <div className="bg-[#1A4A9E] py-3.5 overflow-hidden">
-        <div className="flex animate-ticker whitespace-nowrap">
-          {[...ticker, ...ticker].map((item, i) => (
-            <span key={i} className="inline-flex items-center gap-3 text-white/80 text-xs font-medium px-6 flex-shrink-0">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#E85E00] flex-shrink-0" />
-              {item}
-            </span>
-          ))}
-        </div>
-      </div>
-
-      {/* ── STATS ── */}
-      <section ref={statsRef} className="py-4 bg-white border-b border-[#ede8e0]">
+      {/* ── 3 · PRODUCT CATEGORIES ── */}
+      <section className="py-20 md:py-28 bg-[#f9f6f1]">
         <div className="site-container">
-          <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-[#ede8e0]">
-            <StatBlock target={24} suffix="+" label={language === 'en' ? 'Years Active' : 'Tahun Aktif'} sublabel={language === 'en' ? 'Since 2001' : 'Sejak 2001'} started={statsInView} />
-            <StatBlock target={10} label={language === 'en' ? 'Product Categories' : 'Kategori Produk'} sublabel={language === 'en' ? 'Agro & feed commodities' : 'Komoditas agro & pakan'} started={statsInView} />
-            <StatBlock target={50} suffix="+" label={language === 'en' ? 'Products Sourced' : 'Produk Disediakan'} sublabel={language === 'en' ? 'India & other origins' : 'India & negara asal lainnya'} started={statsInView} />
-            <StatBlock target={1} suffix=" Day" label={language === 'en' ? 'Response Time' : 'Waktu Respons'} sublabel={language === 'en' ? 'Same day reply' : 'Dibalas hari yang sama'} started={statsInView} />
-          </div>
-        </div>
-      </section>
-
-      {/* ── PRODUCT CATEGORIES ── */}
-      <section className="py-12 md:py-16 bg-[#f9f6f1]">
-        <div className="site-container">
-          <div className="flex items-end justify-between mb-10 flex-wrap gap-4">
-            <div>
-              <p className="eyebrow mb-3">{language === 'en' ? 'Product Categories' : 'Kategori Produk'}</p>
-              <h2 className="text-3xl md:text-4xl font-display text-[#1A4A9E]" data-testid="heading-categories">
-                {language === 'en' ? 'What We Source' : 'Produk yang Kami Sediakan'}
-              </h2>
-              <p className="text-[#6b7280] text-sm mt-2 max-w-md">
-                {language === 'en'
-                  ? 'Ten categories for Indonesian feed mills, food processors and importers'
-                  : 'Sepuluh kategori untuk pabrik pakan, pengolah makanan, dan importir Indonesia'}
+          <div className="flex items-end justify-between mb-12 md:mb-14 flex-wrap gap-6">
+            <div className="max-w-xl">
+              <p className="eyebrow mb-4 flex items-center gap-2">
+                <span className="h-1 w-1 rounded-full bg-[#E85E00]" />
+                {language === 'en' ? 'Product Portfolio' : 'Portofolio Produk'}
               </p>
+              <h2 className="text-4xl md:text-6xl font-display text-[#1A4A9E] tracking-tight leading-[1.02]" data-testid="heading-categories">
+                {language === 'en' ? 'What We Source' : 'Yang Kami Sediakan'}
+              </h2>
             </div>
             <Link href="/products">
-              <button className="flex items-center gap-1.5 text-sm font-semibold text-[#1A4A9E] hover:text-[#E85E00] transition-colors">
-                {language === 'en' ? 'All Products' : 'Semua Produk'}
+              <button className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A4A9E] hover:text-[#E85E00] transition-colors border-b border-[#1A4A9E] hover:border-[#E85E00] pb-1">
+                {language === 'en' ? 'View Full Catalog' : 'Lihat Katalog Lengkap'}
                 <ArrowRight className="h-4 w-4" />
               </button>
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-10">
             {productCategories.map((cat, i) => (
               <Link key={i} href={cat.href}>
-                <div className="group relative overflow-hidden rounded-2xl cursor-pointer bg-white shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-[#ede8e0]"
-                  data-testid={`category-card-${i}`}>
-                  <div className="relative overflow-hidden aspect-[16/10]">
+                <article
+                  className="group cursor-pointer"
+                  data-testid={`category-card-${i}`}
+                >
+                  <div className="relative overflow-hidden aspect-[4/5] mb-5 bg-[#ede8e0]">
                     <ResponsiveImage
                       src={cat.img}
                       {...responsiveSet(cat.img)}
                       alt={imageAlt(cat.img, cat.label)}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#1A4A9E]/85 via-[#1A4A9E]/25 to-transparent" />
                     {cat.badge && (
-                      <div className="absolute top-3 left-3">
-                        <span className="bg-[#E85E00] text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide">
+                      <div className="absolute top-4 left-4">
+                        <span className="bg-[#E85E00] text-white text-[10px] font-bold px-3 py-1.5 rounded-sm uppercase tracking-[0.15em] shadow-md">
                           {cat.badge}
                         </span>
                       </div>
                     )}
+                    {/* Bottom-edge orange accent line on hover */}
+                    <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#E85E00] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700" />
                   </div>
-                  <div className="absolute bottom-0 left-0 right-0 p-5">
-                    <div className="text-white font-semibold text-base leading-tight mb-1">{cat.label}</div>
-                    <div className="text-white/60 text-xs">{cat.desc}</div>
-                    <div className="flex items-center gap-1 text-[#E85E00] text-xs font-semibold mt-2 opacity-0 group-hover:opacity-100 transition-opacity">
-                      {language === 'en' ? 'View Products' : 'Lihat Produk'} <ChevronRight className="h-3 w-3" />
+                  <div>
+                    <h3 className="text-xl md:text-2xl font-display text-[#1A4A9E] leading-tight mb-2 group-hover:text-[#E85E00] transition-colors">
+                      {cat.label}
+                    </h3>
+                    <p className="text-sm text-[#6b7280] leading-relaxed mb-3">{cat.desc}</p>
+                    <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1A4A9E] uppercase tracking-wider">
+                      {language === 'en' ? 'View category' : 'Lihat kategori'}
+                      <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                     </div>
                   </div>
-                </div>
+                </article>
               </Link>
             ))}
           </div>
-
-          <div className="mt-8 text-center">
-            <Link href="/products">
-              <button className="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#1A4A9E] text-[#1A4A9E] hover:bg-[#1A4A9E] hover:text-white text-sm font-semibold rounded-xl transition-all">
-                {language === 'en' ? 'View All 10 Product Categories' : 'Lihat Semua 10 Kategori Produk'}
-                <ArrowRight className="h-4 w-4" />
-              </button>
-            </Link>
-          </div>
         </div>
       </section>
 
-      {/* ── WHY CHOOSE US ── */}
-      <section className="py-12 md:py-16 bg-white">
+      {/* ── 4 · ABOUT SVEE ── editorial story */}
+      <section className="py-20 md:py-28 bg-white">
         <div className="site-container">
-          <div className="text-center mb-8">
-            <p className="eyebrow mb-3">{language === 'en' ? 'Why Choose Us' : 'Mengapa Memilih Kami'}</p>
-            <h2 className="text-3xl md:text-4xl font-display text-[#1A4A9E] mb-3">
-              {language === 'en' ? 'Practical Sourcing Support You Can Rely On' : 'Dukungan Pengadaan Praktis yang Bisa Anda Andalkan'}
-            </h2>
-            <p className="text-[#6b7280] text-base max-w-xl mx-auto">
-              {language === 'en'
-                ? 'We focus on being useful — not just promising. Here is what we actually do.'
-                : 'Kami berfokus untuk benar-benar berguna — bukan sekadar berjanji. Inilah yang kami kerjakan.'}
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {whyChooseUs.map((item, i) => (
-              <div key={i} className="bg-[#f9f6f1] rounded-2xl p-6 border border-[#ede8e0] hover:shadow-md transition-shadow">
-                <div className={`inline-flex items-center justify-center h-11 w-11 rounded-xl mb-4 ${item.color}`}>
-                  <item.icon className="h-5 w-5" />
+          <div className="grid lg:grid-cols-[5fr_6fr] gap-12 lg:gap-20 items-center">
+            <div className="relative">
+              <div className="relative overflow-hidden aspect-[4/5] shadow-2xl">
+                <ResponsiveImage
+                  src={contentImages.about}
+                  {...responsiveSet(contentImages.about)}
+                  alt={imageAlt(contentImages.about, 'PT Svee International — Jakarta head office')}
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0F2E63]/70 via-transparent to-transparent" />
+                <div className="absolute bottom-7 left-7 right-7 flex items-end justify-between gap-4">
+                  <div>
+                    <div className="text-[10px] uppercase tracking-[0.2em] text-white/70 font-semibold mb-1.5">
+                      {language === 'en' ? 'Established' : 'Didirikan'}
+                    </div>
+                    <div className="text-5xl md:text-6xl font-display text-white leading-none">2001</div>
+                  </div>
+                  <div className="text-right">
+                    <div className="text-[10px] uppercase tracking-[0.2em] text-white/70 font-semibold mb-1.5">
+                      {language === 'en' ? 'Head Office' : 'Kantor Pusat'}
+                    </div>
+                    <div className="text-sm text-white font-semibold">Jakarta, ID</div>
+                  </div>
                 </div>
-                <h3 className="font-semibold text-[#1A4A9E] text-sm mb-2">{item.title}</h3>
-                <p className="text-[#6b7280] text-sm leading-relaxed">{item.desc}</p>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── ABOUT STRIP ── */}
-      <section className="py-10 md:py-12 bg-[#f9f6f1]">
-        <div className="site-container">
-          <div className="grid lg:grid-cols-[auto_1fr] gap-8 items-center">
-            <div className="relative overflow-hidden rounded-2xl shadow-lg aspect-video lg:w-80">
-              <ResponsiveImage
-                src={contentImages.about}
-                {...responsiveSet(contentImages.about)}
-                alt={imageAlt(contentImages.about, 'PT Svee International — sustainable sourcing')}
-                className="w-full h-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#1A4A9E]/60 to-transparent" />
             </div>
-            <div className="space-y-3">
-              <h2 className="text-2xl md:text-3xl font-display text-[#1A4A9E]">
-                {language === 'en' ? 'Sourcing Bridge — India to Indonesia' : 'Jembatan Pengadaan — India ke Indonesia'}
-              </h2>
-              <p className="text-[#4a5568] text-sm leading-relaxed max-w-xl">
-                {language === 'en'
-                  ? 'Based in Jakarta since 2001. We help feed mills, food processors and commodity importers source from India with full spec coordination and document follow-up.'
-                  : 'Berkedudukan di Jakarta sejak tahun 2001. Kami membantu pabrik pakan, pengolah makanan, dan importir komoditas mengadakan barang dari India dengan koordinasi spesifikasi yang lengkap dan tindak lanjut dokumen.'}
+
+            <div className="space-y-7">
+              <p className="eyebrow flex items-center gap-2">
+                <span className="h-1 w-1 rounded-full bg-[#E85E00]" />
+                {language === 'en' ? 'About PT Svee International' : 'Tentang PT Svee International'}
               </p>
+              <h2 className="text-4xl md:text-6xl font-display text-[#1A4A9E] tracking-tight leading-[1.02]">
+                {language === 'en' ? (
+                  <>A quarter‑century of <span className="italic font-normal text-[#E85E00]">trust</span> in commodity sourcing.</>
+                ) : (
+                  <>Seperempat abad <span className="italic font-normal text-[#E85E00]">kepercayaan</span> dalam pengadaan komoditas.</>
+                )}
+              </h2>
+              <p className="text-base md:text-lg text-[#4a5568] leading-relaxed">
+                {language === 'en'
+                  ? 'Since 2001, PT Svee International has helped Indonesian feed mills, food processors, snack manufacturers and commodity importers source agricultural raw materials from India — coordinating supplier vetting, specification matching, and full shipment documentation through every container we move.'
+                  : 'Sejak tahun 2001, PT Svee International telah membantu pabrik pakan, pengolah makanan, produsen makanan ringan, dan importir komoditas Indonesia mengadakan bahan baku pertanian dari India — mengoordinasikan verifikasi pemasok, kesesuaian spesifikasi, dan dokumentasi pengiriman lengkap pada setiap kontainer.'}
+              </p>
+
+              <div className="grid grid-cols-3 gap-6 py-7 border-y border-[#ede8e0]">
+                {[
+                  { val: '25', lbl: language === 'en' ? 'Years Active' : 'Tahun Aktif' },
+                  { val: '50+', lbl: language === 'en' ? 'Products' : 'Produk' },
+                  { val: '10', lbl: language === 'en' ? 'Categories' : 'Kategori' },
+                ].map((s) => (
+                  <div key={s.lbl}>
+                    <div className="text-3xl md:text-4xl font-display text-[#1A4A9E] leading-none mb-2">{s.val}</div>
+                    <div className="text-[10px] uppercase tracking-[0.15em] text-[#6b7280] font-semibold">{s.lbl}</div>
+                  </div>
+                ))}
+              </div>
+
               <Link href="/about">
-                <button className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A4A9E] hover:text-[#E85E00] transition-colors">
-                  {language === 'en' ? 'Learn More' : 'Selengkapnya'}
+                <button className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A4A9E] hover:text-[#E85E00] transition-colors border-b border-[#1A4A9E] hover:border-[#E85E00] pb-1">
+                  {language === 'en' ? 'Read Our Story' : 'Baca Cerita Kami'}
                   <ArrowRight className="h-4 w-4" />
                 </button>
               </Link>
@@ -451,96 +404,52 @@ export default function Home() {
         </div>
       </section>
 
-
-      {/* ── ORIGIN MARKETS ── */}
-      <section className="py-12 md:py-16 bg-[#f9f6f1] border-t border-[#ede8e0]">
+      {/* ── 5 · SERVICES — compact editorial list ── */}
+      <section className="py-20 md:py-28 bg-[#f9f6f1]">
         <div className="site-container">
-          <div className="text-center mb-8">
-            <p className="eyebrow mb-3">{language === 'en' ? 'Origin Markets' : 'Negara Asal'}</p>
-            <h2 className="text-3xl md:text-4xl font-display text-[#1A4A9E]">
-              {language === 'en' ? 'Sourcing From Reliable Origin Markets' : 'Pengadaan dari Negara Asal Terpercaya'}
-            </h2>
-            <p className="text-[#6b7280] text-sm mt-2 max-w-md mx-auto">
-              {language === 'en'
-                ? 'We support Indonesian buyers primarily from India, plus other origins checked case by case'
-                : 'Kami mendukung pembeli Indonesia terutama dari India, ditambah negara asal lain yang dicek berdasarkan permintaan'}
+          <div className="max-w-2xl mb-14">
+            <p className="eyebrow mb-4 flex items-center gap-2">
+              <span className="h-1 w-1 rounded-full bg-[#E85E00]" />
+              {language === 'en' ? 'Capabilities' : 'Kapabilitas'}
             </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {(language === 'en' ? [
-              { code: 'IN', country: 'India', products: 'SBM · Maize Grits · Spices · Oilseeds · Pulses · Liquid Glucose', color: 'from-orange-400 to-orange-600', main: true },
-              { code: 'ID', country: 'Indonesia', products: 'Palm Oil · Local Commodities', color: 'from-red-400 to-red-600', main: false },
-              { code: 'AS', country: 'Other Asian Origins', products: 'Myanmar · Vietnam · Checked on requirement', color: 'from-emerald-400 to-emerald-600', main: false },
-              { code: 'GL', country: 'Global Origins', products: 'Australia · Black Sea · Case by case', color: 'from-sky-400 to-sky-600', main: false },
-            ] : [
-              { code: 'IN', country: 'India', products: 'SBM · Maize Grits · Rempah · Biji Minyak · Kacang · Liquid Glucose', color: 'from-orange-400 to-orange-600', main: true },
-              { code: 'ID', country: 'Indonesia', products: 'Minyak Sawit · Komoditas Lokal', color: 'from-red-400 to-red-600', main: false },
-              { code: 'AS', country: 'Negara Asal Asia Lainnya', products: 'Myanmar · Vietnam · Dicek sesuai kebutuhan', color: 'from-emerald-400 to-emerald-600', main: false },
-              { code: 'GL', country: 'Negara Asal Global', products: 'Australia · Black Sea · Berdasarkan permintaan', color: 'from-sky-400 to-sky-600', main: false },
-            ]).map((o, i) => (
-              <div key={i}
-                className={`bg-white rounded-2xl border p-6 transition-shadow hover:shadow-md ${o.main ? 'border-[#E85E00] shadow-sm' : 'border-[#ede8e0]'}`}
-                data-testid={`origin-tile-${i}`}>
-                <div className={`h-12 w-12 bg-gradient-to-br ${o.color} rounded-xl flex items-center justify-center text-white font-bold text-sm shadow-sm mb-4`}>
-                  {o.code}
-                </div>
-                <div className="font-semibold text-[#1A4A9E] text-sm mb-1.5 flex items-center gap-2">
-                  {o.country}
-                  {o.main && <span className="text-[10px] bg-[#E85E00] text-white px-2 py-0.5 rounded-full font-bold">Primary</span>}
-                </div>
-                <div className="text-[#6b7280] text-xs leading-relaxed">{o.products}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── SERVICES ── */}
-      <section className="py-12 md:py-16 bg-white">
-        <div className="site-container">
-          <div className="text-center mb-8">
-            <p className="eyebrow mb-3">{language === 'en' ? 'Our Services' : 'Layanan Kami'}</p>
-            <h2 className="text-3xl md:text-4xl font-display text-[#1A4A9E]" data-testid="heading-services">
-              {language === 'en' ? 'How We Can Help' : 'Cara Kami Membantu'}
+            <h2 className="text-4xl md:text-6xl font-display text-[#1A4A9E] tracking-tight leading-[1.02]" data-testid="heading-services">
+              {language === 'en' ? 'End‑to‑end sourcing support.' : 'Dukungan pengadaan menyeluruh.'}
             </h2>
-            <p className="text-[#6b7280] text-sm mt-2 max-w-md mx-auto" data-testid="text-services-subtitle">
-              {language === 'en'
-                ? 'From first product enquiry to shipment arrival — practical sourcing support at each step'
-                : 'Dari pertanyaan produk pertama hingga pengiriman tiba — dukungan pengadaan yang praktis di setiap tahap'}
-            </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {allServices.map((service, idx) => {
-              const Icon = serviceIconMap[service.icon] || serviceIconMap.default;
-              const colors = [
-                'bg-blue-50 text-[#1A4A9E]',
-                'bg-amber-50 text-amber-700',
-                'bg-green-50 text-green-700',
-                'bg-rose-50 text-rose-700',
-                'bg-teal-50 text-teal-700',
-              ];
-              return (
-                <div key={service.id}
-                  className="bg-[#f9f6f1] rounded-2xl p-6 border border-[#ede8e0] hover:shadow-md transition-all hover:-translate-y-0.5 group"
-                  data-testid={`card-service-${service.id}`}>
-                  <div className={`inline-flex items-center justify-center h-11 w-11 rounded-xl mb-4 ${colors[idx % colors.length]}`}>
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <h3 className="font-semibold text-[#1A4A9E] text-sm leading-tight mb-2">
+          <div className="border-t border-[#1A4A9E]/15">
+            {allServices.slice(0, 5).map((service, idx) => (
+              <div
+                key={service.id}
+                className="group grid grid-cols-[auto_1fr_auto] md:grid-cols-[80px_1fr_auto] gap-4 md:gap-8 items-start py-7 md:py-9 border-b border-[#1A4A9E]/15 transition-colors"
+                data-testid={`card-service-${service.id}`}
+              >
+                <div className="text-2xl md:text-3xl font-display text-[#1A4A9E]/30 tabular-nums leading-none pt-1">
+                  {String(idx + 1).padStart(2, '0')}
+                </div>
+                <div>
+                  <h3 className="font-display text-2xl md:text-3xl text-[#1A4A9E] leading-tight mb-2 group-hover:text-[#E85E00] transition-colors">
                     {service.title[language]}
                   </h3>
-                  <p className="text-[#6b7280] text-xs leading-relaxed line-clamp-3">
+                  <p className="text-sm md:text-base text-[#6b7280] leading-relaxed max-w-2xl">
                     {service.description[language]}
                   </p>
                 </div>
-              );
-            })}
+                <Link href="/services">
+                  <button
+                    className="hidden md:inline-flex items-center justify-center h-10 w-10 rounded-full border border-[#1A4A9E]/30 text-[#1A4A9E] hover:bg-[#1A4A9E] hover:text-white hover:border-[#1A4A9E] transition-all"
+                    aria-label={language === 'en' ? 'See services' : 'Lihat layanan'}
+                  >
+                    <ArrowRight className="h-4 w-4" />
+                  </button>
+                </Link>
+              </div>
+            ))}
           </div>
 
-          <div className="text-center mt-8">
+          <div className="mt-12">
             <Link href="/services">
-              <button className="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#1A4A9E] text-[#1A4A9E] hover:bg-[#1A4A9E] hover:text-white text-sm font-semibold rounded-xl transition-all">
+              <button className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A4A9E] hover:text-[#E85E00] transition-colors border-b border-[#1A4A9E] hover:border-[#E85E00] pb-1">
                 {language === 'en' ? 'See All Services' : 'Lihat Semua Layanan'}
                 <ArrowRight className="h-4 w-4" />
               </button>
@@ -549,27 +458,40 @@ export default function Home() {
         </div>
       </section>
 
-
-      {/* ── BOTTOM CTA ── */}
-      <section className="relative py-10 md:py-12 bg-[#1A4A9E] overflow-hidden">
-        <div className="absolute inset-0 opacity-[0.04]"
-          style={{ backgroundImage: 'repeating-linear-gradient(45deg, white 0, white 1px, transparent 0, transparent 50%)', backgroundSize: '20px 20px' }} />
-        <div className="relative site-container text-center z-10 max-w-2xl mx-auto">
-          <h2 className="text-2xl md:text-3xl font-display text-white mb-5">
-            {language === 'en'
-              ? 'Ready to Source?'
-              : 'Siap Memulai Pengadaan?'}
+      {/* ── 6 · CTA ── */}
+      <section className="relative py-20 md:py-28 bg-[#0F2E63] overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-[0.04]"
+          style={{ backgroundImage: 'repeating-linear-gradient(45deg, white 0, white 1px, transparent 0, transparent 50%)', backgroundSize: '20px 20px' }}
+        />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-0.5 bg-[#E85E00]" />
+        <div className="relative site-container text-center max-w-3xl mx-auto">
+          <p className="eyebrow text-white/60 mb-5 flex items-center justify-center gap-2">
+            <span className="h-1 w-1 rounded-full bg-[#E85E00]" />
+            {language === 'en' ? 'Start a Conversation' : 'Mulai Diskusi'}
+          </p>
+          <h2 className="text-4xl md:text-6xl font-display text-white tracking-tight leading-[1.02] mb-6">
+            {language === 'en' ? (
+              <>Tell us what you need to source.</>
+            ) : (
+              <>Beritahu kebutuhan pengadaan Anda.</>
+            )}
           </h2>
+          <p className="text-base md:text-lg text-white/65 leading-relaxed mb-10 max-w-xl mx-auto">
+            {language === 'en'
+              ? 'Send us your product, quantity and destination via WhatsApp — we typically respond the same business day.'
+              : 'Kirimkan produk, kuantitas, dan tujuan Anda via WhatsApp — kami biasanya merespons pada hari kerja yang sama.'}
+          </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href={waUrl(heroWaMsg)} target="_blank" rel="noopener noreferrer">
-              <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#E85E00] hover:bg-[#CC5200] text-white text-sm font-semibold rounded-xl transition-all shadow-lg hover:-translate-y-0.5">
+              <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-[#E85E00] hover:bg-[#CC5200] text-white text-base font-semibold rounded-xl transition-all shadow-[0_8px_32px_rgba(232,94,0,0.45)] hover:-translate-y-0.5">
                 <WhatsAppIcon className="h-5 w-5" />
                 {language === 'en' ? 'WhatsApp Enquiry' : 'Pertanyaan via WhatsApp'}
               </button>
             </a>
-            <Link href="/products">
-              <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 border-2 border-white/20 hover:border-white/40 text-white/80 hover:text-white text-sm font-semibold rounded-xl transition-all">
-                {language === 'en' ? 'Browse Products' : 'Lihat Produk'}
+            <Link href="/contact">
+              <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 border border-white/25 hover:border-white/50 text-white/85 hover:text-white text-base font-semibold rounded-xl transition-all">
+                {language === 'en' ? 'Contact Us' : 'Hubungi Kami'}
                 <ChevronRight className="h-4 w-4" />
               </button>
             </Link>
