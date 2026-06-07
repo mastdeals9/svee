@@ -1,6 +1,6 @@
 import { useI18n } from '@/lib/i18n';
 import { Link } from 'wouter';
-import { ArrowRight, Award, ShieldCheck, FileText, Globe as Globe2, ChevronRight } from 'lucide-react';
+import { ArrowRight, ChevronRight } from 'lucide-react';
 import { services as allServices } from '@/data/services';
 import { heroImages, contentImages, imageAlt, responsiveSet } from '@/data/media';
 import { ResponsiveImage } from '@/components/common/ResponsiveImage';
@@ -158,24 +158,20 @@ export default function Home() {
 
   const trustItems = [
     {
-      icon: Award,
       title: language === 'en' ? 'Since 2001' : 'Sejak 2001',
       sub: language === 'en' ? 'Jakarta · 25 years' : 'Jakarta · 25 tahun',
     },
     {
-      icon: Globe2,
-      title: language === 'en' ? 'India ↔ Indonesia' : 'India ↔ Indonesia',
-      sub: language === 'en' ? 'Direct sourcing focus' : 'Fokus pengadaan langsung',
-    },
-    {
-      icon: FileText,
       title: language === 'en' ? '10 Categories' : '10 Kategori',
-      sub: language === 'en' ? '50+ commodities sourced' : '50+ komoditas tersedia',
+      sub: language === 'en' ? 'Across agro & feed' : 'Lintas agro & pakan',
     },
     {
-      icon: ShieldCheck,
-      title: language === 'en' ? 'COA & Documentation' : 'COA & Dokumentasi',
-      sub: language === 'en' ? 'BL · Phyto · Fumigation · COO' : 'BL · Fitosanitasi · Fumigasi · COO',
+      title: language === 'en' ? '50+ Products' : '50+ Produk',
+      sub: language === 'en' ? 'India & origin markets' : 'India & negara asal lainnya',
+    },
+    {
+      title: language === 'en' ? 'Full Documentation' : 'Dokumentasi Lengkap',
+      sub: language === 'en' ? 'COA · BL · Phyto · COO' : 'COA · BL · Fitosanitasi · COO',
     },
   ];
 
@@ -200,13 +196,13 @@ export default function Home() {
         <div className="absolute inset-0 flex items-end">
           <div className="site-container pb-14 md:pb-20 w-full">
             <div className="max-w-3xl animate-fade-in space-y-7">
-              <div className="inline-flex items-center gap-2.5 border border-white/30 rounded-full px-4 py-1.5 backdrop-blur-sm">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#E85E00]" />
-                <span className="text-[10px] md:text-xs font-semibold text-white/85 uppercase tracking-[0.18em]">
+              <div className="space-y-3">
+                <div className="h-px w-12 bg-white/50" />
+                <p className="text-[10px] md:text-xs font-semibold text-white/80 uppercase tracking-[0.22em]">
                   {language === 'en'
                     ? 'Est. 2001 · Jakarta, Indonesia'
                     : 'Didirikan 2001 · Jakarta, Indonesia'}
-                </span>
+                </p>
               </div>
 
               <h1
@@ -214,9 +210,9 @@ export default function Home() {
                 data-testid="heading-hero-title"
               >
                 {language === 'en' ? (
-                  <>The Bridge for<br /><span className="italic font-normal">India–Indonesia</span><br />Commodity Trade.</>
+                  <>The Bridge for<br />India–Indonesia<br />Commodity Trade.</>
                 ) : (
-                  <>Jembatan Perdagangan<br /><span className="italic font-normal">India–Indonesia</span><br />untuk Komoditas Agro.</>
+                  <>Jembatan Perdagangan<br />India–Indonesia<br />untuk Komoditas Agro.</>
                 )}
               </h1>
 
@@ -248,24 +244,19 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── 2 · TRUST BAR ── */}
+      {/* ── 2 · TRUST BAR — typographic hairline row ── */}
       <section className="bg-white border-b border-[#ede8e0]">
-        <div className="site-container py-8 md:py-10">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-7">
-            {trustItems.map((item, i) => {
-              const Icon = item.icon;
-              return (
-                <div key={i} className="flex items-start gap-3.5">
-                  <div className="h-10 w-10 rounded-lg bg-[#1A4A9E]/8 text-[#1A4A9E] flex items-center justify-center flex-shrink-0">
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <div className="min-w-0">
-                    <div className="font-semibold text-[#1A4A9E] text-sm leading-tight mb-0.5">{item.title}</div>
-                    <div className="text-[#6b7280] text-xs leading-relaxed">{item.sub}</div>
-                  </div>
+        <div className="site-container py-10 md:py-14">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-10 md:divide-x md:divide-[#ede8e0]">
+            {trustItems.map((item, i) => (
+              <div key={i} className="md:px-8 first:md:pl-0 last:md:pr-0">
+                <div className="h-px w-8 bg-[#E85E00] mb-4" />
+                <div className="font-display text-[#1A4A9E] text-xl md:text-2xl leading-tight mb-1.5">
+                  {item.title}
                 </div>
-              );
-            })}
+                <div className="text-[#6b7280] text-xs md:text-sm leading-relaxed">{item.sub}</div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -273,10 +264,10 @@ export default function Home() {
       {/* ── 3 · PRODUCT CATEGORIES ── */}
       <section className="py-20 md:py-28 bg-[#f9f6f1]">
         <div className="site-container">
-          <div className="flex items-end justify-between mb-12 md:mb-14 flex-wrap gap-6">
-            <div className="max-w-xl">
-              <p className="eyebrow mb-4 flex items-center gap-2">
-                <span className="h-1 w-1 rounded-full bg-[#E85E00]" />
+          <div className="flex items-end justify-between mb-14 md:mb-16 flex-wrap gap-6">
+            <div className="max-w-xl space-y-4">
+              <div className="h-px w-12 bg-[#E85E00]" />
+              <p className="text-[10px] md:text-xs font-semibold text-[#1A4A9E] uppercase tracking-[0.22em]">
                 {language === 'en' ? 'Product Portfolio' : 'Portofolio Produk'}
               </p>
               <h2 className="text-4xl md:text-6xl font-display text-[#1A4A9E] tracking-tight leading-[1.02]" data-testid="heading-categories">
@@ -291,7 +282,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-5 gap-y-12">
             {productCategories.map((cat, i) => (
               <Link key={i} href={cat.href}>
                 <article
@@ -305,25 +296,12 @@ export default function Home() {
                       alt={imageAlt(cat.img, cat.label)}
                       className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
                     />
-                    {cat.badge && (
-                      <div className="absolute top-4 left-4">
-                        <span className="bg-[#E85E00] text-white text-[10px] font-bold px-3 py-1.5 rounded-sm uppercase tracking-[0.15em] shadow-md">
-                          {cat.badge}
-                        </span>
-                      </div>
-                    )}
-                    {/* Bottom-edge orange accent line on hover */}
-                    <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#E85E00] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700" />
                   </div>
                   <div>
                     <h3 className="text-xl md:text-2xl font-display text-[#1A4A9E] leading-tight mb-2 group-hover:text-[#E85E00] transition-colors">
                       {cat.label}
                     </h3>
-                    <p className="text-sm text-[#6b7280] leading-relaxed mb-3">{cat.desc}</p>
-                    <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1A4A9E] uppercase tracking-wider">
-                      {language === 'en' ? 'View category' : 'Lihat kategori'}
-                      <ChevronRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-                    </div>
+                    <p className="text-sm text-[#6b7280] leading-relaxed">{cat.desc}</p>
                   </div>
                 </article>
               </Link>
@@ -363,16 +341,16 @@ export default function Home() {
             </div>
 
             <div className="space-y-7">
-              <p className="eyebrow flex items-center gap-2">
-                <span className="h-1 w-1 rounded-full bg-[#E85E00]" />
-                {language === 'en' ? 'About PT Svee International' : 'Tentang PT Svee International'}
-              </p>
+              <div className="space-y-4">
+                <div className="h-px w-12 bg-[#E85E00]" />
+                <p className="text-[10px] md:text-xs font-semibold text-[#1A4A9E] uppercase tracking-[0.22em]">
+                  {language === 'en' ? 'About PT Svee International' : 'Tentang PT Svee International'}
+                </p>
+              </div>
               <h2 className="text-4xl md:text-6xl font-display text-[#1A4A9E] tracking-tight leading-[1.02]">
-                {language === 'en' ? (
-                  <>A quarter‑century of <span className="italic font-normal text-[#E85E00]">trust</span> in commodity sourcing.</>
-                ) : (
-                  <>Seperempat abad <span className="italic font-normal text-[#E85E00]">kepercayaan</span> dalam pengadaan komoditas.</>
-                )}
+                {language === 'en'
+                  ? 'A quarter-century of trust in commodity sourcing.'
+                  : 'Seperempat abad kepercayaan dalam pengadaan komoditas.'}
               </h2>
               <p className="text-base md:text-lg text-[#4a5568] leading-relaxed">
                 {language === 'en'
@@ -407,43 +385,36 @@ export default function Home() {
       {/* ── 5 · SERVICES — compact editorial list ── */}
       <section className="py-20 md:py-28 bg-[#f9f6f1]">
         <div className="site-container">
-          <div className="max-w-2xl mb-14">
-            <p className="eyebrow mb-4 flex items-center gap-2">
-              <span className="h-1 w-1 rounded-full bg-[#E85E00]" />
+          <div className="max-w-2xl mb-14 md:mb-16 space-y-4">
+            <div className="h-px w-12 bg-[#E85E00]" />
+            <p className="text-[10px] md:text-xs font-semibold text-[#1A4A9E] uppercase tracking-[0.22em]">
               {language === 'en' ? 'Capabilities' : 'Kapabilitas'}
             </p>
             <h2 className="text-4xl md:text-6xl font-display text-[#1A4A9E] tracking-tight leading-[1.02]" data-testid="heading-services">
-              {language === 'en' ? 'End‑to‑end sourcing support.' : 'Dukungan pengadaan menyeluruh.'}
+              {language === 'en' ? 'End-to-end sourcing support.' : 'Dukungan pengadaan menyeluruh.'}
             </h2>
           </div>
 
           <div className="border-t border-[#1A4A9E]/15">
             {allServices.slice(0, 5).map((service, idx) => (
-              <div
-                key={service.id}
-                className="group grid grid-cols-[auto_1fr_auto] md:grid-cols-[80px_1fr_auto] gap-4 md:gap-8 items-start py-7 md:py-9 border-b border-[#1A4A9E]/15 transition-colors"
-                data-testid={`card-service-${service.id}`}
-              >
-                <div className="text-2xl md:text-3xl font-display text-[#1A4A9E]/30 tabular-nums leading-none pt-1">
-                  {String(idx + 1).padStart(2, '0')}
+              <Link key={service.id} href="/services">
+                <div
+                  className="group grid grid-cols-[64px_1fr] md:grid-cols-[96px_1fr] gap-4 md:gap-10 items-start py-8 md:py-10 border-b border-[#1A4A9E]/15 cursor-pointer transition-colors"
+                  data-testid={`card-service-${service.id}`}
+                >
+                  <div className="text-xl md:text-2xl font-display text-[#1A4A9E]/30 tabular-nums leading-none pt-2">
+                    {String(idx + 1).padStart(2, '0')}
+                  </div>
+                  <div>
+                    <h3 className="font-display text-2xl md:text-3xl text-[#1A4A9E] leading-tight mb-2 group-hover:text-[#E85E00] transition-colors">
+                      {service.title[language]}
+                    </h3>
+                    <p className="text-sm md:text-base text-[#6b7280] leading-relaxed max-w-2xl">
+                      {service.description[language]}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h3 className="font-display text-2xl md:text-3xl text-[#1A4A9E] leading-tight mb-2 group-hover:text-[#E85E00] transition-colors">
-                    {service.title[language]}
-                  </h3>
-                  <p className="text-sm md:text-base text-[#6b7280] leading-relaxed max-w-2xl">
-                    {service.description[language]}
-                  </p>
-                </div>
-                <Link href="/services">
-                  <button
-                    className="hidden md:inline-flex items-center justify-center h-10 w-10 rounded-full border border-[#1A4A9E]/30 text-[#1A4A9E] hover:bg-[#1A4A9E] hover:text-white hover:border-[#1A4A9E] transition-all"
-                    aria-label={language === 'en' ? 'See services' : 'Lihat layanan'}
-                  >
-                    <ArrowRight className="h-4 w-4" />
-                  </button>
-                </Link>
-              </div>
+              </Link>
             ))}
           </div>
 
@@ -464,18 +435,17 @@ export default function Home() {
           className="absolute inset-0 opacity-[0.04]"
           style={{ backgroundImage: 'repeating-linear-gradient(45deg, white 0, white 1px, transparent 0, transparent 50%)', backgroundSize: '20px 20px' }}
         />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-0.5 bg-[#E85E00]" />
         <div className="relative site-container text-center max-w-3xl mx-auto">
-          <p className="eyebrow text-white/60 mb-5 flex items-center justify-center gap-2">
-            <span className="h-1 w-1 rounded-full bg-[#E85E00]" />
-            {language === 'en' ? 'Start a Conversation' : 'Mulai Diskusi'}
-          </p>
+          <div className="flex flex-col items-center mb-6 space-y-4">
+            <div className="h-px w-12 bg-[#E85E00]" />
+            <p className="text-[10px] md:text-xs font-semibold text-white/60 uppercase tracking-[0.22em]">
+              {language === 'en' ? 'Start a Conversation' : 'Mulai Diskusi'}
+            </p>
+          </div>
           <h2 className="text-4xl md:text-6xl font-display text-white tracking-tight leading-[1.02] mb-6">
-            {language === 'en' ? (
-              <>Tell us what you need to source.</>
-            ) : (
-              <>Beritahu kebutuhan pengadaan Anda.</>
-            )}
+            {language === 'en'
+              ? 'Tell us what you need to source.'
+              : 'Beritahu kebutuhan pengadaan Anda.'}
           </h2>
           <p className="text-base md:text-lg text-white/65 leading-relaxed mb-10 max-w-xl mx-auto">
             {language === 'en'
